@@ -1,0 +1,65 @@
+{
+  "slug": "rd-katari",
+  "fullName": "Ram Dass Katari",
+  "rank": "Admiral (then Vice Admiral as CNS)",
+  "serviceId": "indian-navy",
+  "unit": "Chief of the Naval Staff",
+  "state": "Tamil Nadu",
+  "historicalPeriod": "1958-1962",
+  "award": {
+    "name": "First Indian Chief of the Naval Staff",
+    "citationUrl": "https://indiannavy.nic.in/content/24th-admiral-rd-katari-memorial-lecture"
+  },
+  "portraitImagePath": "data:image/jpeg;base64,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",
+  "portraitImageAlt": "Portrait of Admiral Ram Dass Katari, first Indian Chief of the Naval Staff",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Admiral Ram Dass Katari was the first Indian to serve as Chief of the Naval Staff (22 April 1958 – 4 June 1962). His tenure shaped the modern Indian Navy, including the commissioning of INS Vikrant and naval operations during the liberation of Goa.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "From Dufferin to Flag Rank",
+      "content": "Ram Dass Katari was born on 8 October 1911 in Chingleput, Madras Presidency. He joined the first cadet batch of the training ship Dufferin in 1927, topped the entrance examination and later won the Viceroy’s Gold Medal. He served during the Second World War, commanded ships after Independence, and became the first Indian officer to command the Indian Fleet in 1956.",
+      "sources": [
+        {
+          "title": "24th Admiral RD Katari Memorial Lecture",
+          "url": "https://indiannavy.nic.in/content/24th-admiral-rd-katari-memorial-lecture",
+          "publisher": "Indian Navy",
+          "notes": "Official memorial note on first Indian CNS tenure and legacy"
+        },
+        {
+          "title": "Maritime Heritage – Indian Navy",
+          "url": "https://jin2026.php-staging.com/en/page/maritime-heritage.html",
+          "publisher": "Indian Navy Recruitment Portal",
+          "notes": "Historical reference to Katari as first Indian Chief of Naval Staff"
+        }
+      ]
+    },
+    {
+      "id": "chief-of-naval-staff",
+      "heading": "Chief of the Naval Staff",
+      "content": "Katari assumed charge as Chief of the Naval Staff on 22 April 1958 — the first Indian to hold the office. During his tenure the Navy consolidated acquisitions, improved training and operational effectiveness, and commissioned India’s first aircraft carrier, INS Vikrant. He also led naval operations during the liberation of Goa in December 1961. He retired on 4 June 1962 and later served as India’s Ambassador to Burma.",
+      "sources": [
+        {
+          "title": "24th Admiral RD Katari Memorial Lecture",
+          "url": "https://indiannavy.nic.in/content/24th-admiral-rd-katari-memorial-lecture",
+          "publisher": "Indian Navy",
+          "notes": "Official CNS dates, Goa and indigenisation legacy"
+        },
+        {
+          "title": "PIB – Indian Navy Crest and Motto",
+          "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1880977&lang=2&reg=48",
+          "publisher": "Press Information Bureau",
+          "notes": "Supports official Navy institutional identity of the period"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Indian Navy",
+    "Chief of Naval Staff",
+    "INS Vikrant",
+    "Goa 1961",
+    "Leadership"
+  ]
+}

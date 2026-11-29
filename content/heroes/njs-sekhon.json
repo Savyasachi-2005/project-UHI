@@ -1,0 +1,65 @@
+{
+  "slug": "njs-sekhon",
+  "fullName": "Nirmal Jit Singh Sekhon",
+  "rank": "Flying Officer",
+  "serviceId": "indian-air-force",
+  "unit": "No. 18 Squadron",
+  "state": "Punjab",
+  "historicalPeriod": "1971",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://www.gallantryawards.gov.in/assets/uploads/styles/awardee_img/public/sites/default/files/PVC_FONirmalJitSinghSekhon_221213_SG_final_compressed-2022-12-13-0606-1212.pdf"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiYtZkXtOgk5CKMAea6TqG8KfZICGVZVgkLQ-IZjM7Tw&s=10",
+  "portraitImageAlt": "Portrait of Flying Officer Nirmal Jit Singh Sekhon, the only IAF Param Vir Chakra recipient",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Flying Officer Nirmal Jit Singh Sekhon is the only Indian Air Force officer awarded the Param Vir Chakra. On 14 December 1971 he scrambled under attack to defend Srinagar airfield against a larger enemy force and fought until he was shot down.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Air Warrior of No. 18 Squadron",
+      "content": "Nirmal Jit Singh Sekhon served as a Flying Officer with No. 18 Squadron of the Indian Air Force. During the 1971 war he was tasked with the air defence of Srinagar.",
+      "sources": [
+        {
+          "title": "Citation PDF – Flying Officer Nirmal Jit Singh Sekhon",
+          "url": "https://www.gallantryawards.gov.in/assets/uploads/styles/awardee_img/public/sites/default/files/PVC_FONirmalJitSinghSekhon_221213_SG_final_compressed-2022-12-13-0606-1212.pdf",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC citation"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Flying Officer Nirmaljit Singh Sekhon as PVC awardee"
+        }
+      ]
+    },
+    {
+      "id": "srinagar-defence",
+      "heading": "Defence of Srinagar Airfield",
+      "content": "On 14 December 1971, Flying Officer Sekhon scrambled under attack and engaged enemy Sabre aircraft despite being outnumbered. He pressed the fight in defence of Srinagar airfield and was killed when his aircraft was shot down. For unmatched gallantry in the air, he was awarded the Param Vir Chakra posthumously — the only such award to an IAF officer.",
+      "sources": [
+        {
+          "title": "Citation PDF – Flying Officer Nirmal Jit Singh Sekhon",
+          "url": "https://www.gallantryawards.gov.in/assets/uploads/styles/awardee_img/public/sites/default/files/PVC_FONirmalJitSinghSekhon_221213_SG_final_compressed-2022-12-13-0606-1212.pdf",
+          "publisher": "Ministry of Defence",
+          "notes": "Official air defence action citation"
+        },
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC listing"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Indian Air Force",
+    "1971",
+    "Srinagar",
+    "No. 18 Squadron"
+  ]
+}

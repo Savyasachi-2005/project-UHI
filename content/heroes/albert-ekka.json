@@ -1,0 +1,65 @@
+{
+  "slug": "albert-ekka",
+  "fullName": "Albert Ekka",
+  "rank": "Lance Naik",
+  "serviceId": "indian-army",
+  "unit": "14th Battalion, The Guards",
+  "state": "Jharkhand",
+  "historicalPeriod": "1971",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCq8yFPVXLHRjRnGY89RvOrDpL1Q4AgNPP0Rt1r3WQDA&s=10",
+  "portraitImageAlt": "Portrait of Lance Naik Albert Ekka, Param Vir Chakra recipient of the Battle of Gangasagar",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Lance Naik Albert Ekka silenced enemy machine-gun positions at Gangasagar during the 1971 war despite grievous wounds. His action helped secure a vital objective on the eastern front and earned him the Param Vir Chakra posthumously.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Soldier of The Guards",
+      "content": "Albert Ekka served with the 14th Battalion of The Guards. During the 1971 Indo-Pakistan War he fought on the eastern front in operations that supported the liberation of Bangladesh.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC profile listing"
+        },
+        {
+          "title": "PIB – Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official Gangasagar narrative"
+        }
+      ]
+    },
+    {
+      "id": "gangasagar",
+      "heading": "Battle of Gangasagar",
+      "content": "During the 1971 war, Lance Naik Albert Ekka demonstrated exceptional bravery in the Battle of Gangasagar. Despite being grievously wounded, he charged and silenced multiple enemy machine-gun positions, enabling his battalion to secure a vital objective that facilitated further advances. He was awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "PIB – Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official description of Gangasagar action"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Lance Naik Albert Ekka as PVC awardee"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "The Guards",
+    "1971",
+    "Gangasagar",
+    "Eastern Front"
+  ]
+}

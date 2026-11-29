@@ -1,0 +1,26 @@
+{
+  "serviceId": "replace-with-service-id",
+  "title": "Service Title",
+  "subtitle": "One-line strapline",
+  "description": "Editorial description for the section.",
+  "coverImagePath": "/images/services/replace-image.jpg",
+  "coverImageAlt": "Describe what is visible in the photo",
+  "coverImageCredit": "Photographer / Archive / Source",
+  "coverImageLicense": "License or usage permission note",
+  "folderFiles": [
+    {
+      "name": "File title",
+      "meta": "Short metadata line",
+      "imagePath": "/images/services/optional-file-image.jpg"
+    }
+  ],
+  "sourceReferences": [
+    {
+      "title": "Source title",
+      "url": "https://example.com/source",
+      "publisher": "Publisher name",
+      "notes": "What this source verifies"
+    }
+  ]
+}
+

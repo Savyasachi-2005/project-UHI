@@ -1,0 +1,809 @@
+{
+  "serviceId": "indian-army",
+  "title": "INDIAN ARMY",
+  "subtitle": "Guardians of the land. Sentinels of the nation.",
+  "description": "The Indian Army is the land-based branch of the Indian Armed Forces, entrusted with defending India's sovereignty, protecting its territorial integrity and safeguarding the nation against external aggression. Its institutional history draws upon military traditions that predate independence. Following independence in 1947, the Indian Army became central to the defence of the newly formed nation. On 15 January 1949, General K. M. Cariappa took over command from the last British Commander-in-Chief, becoming the first Indian Commander-in-Chief of independent India. The Army has played a defining role in the Jammu and Kashmir operations of 1947–48, the wars of 1962, 1965 and 1971, the liberation of Goa in 1961, the Kargil conflict of 1999 and numerous other military and security operations. Its responsibilities extend beyond the battlefield to border security, counter-insurgency, peacekeeping, engineering, communications, medical assistance and humanitarian disaster relief. Its regiments and corps include infantry, armoured formations, artillery, engineers, signals, aviation, medical and logistics personnel. Among its distinguished infantry formations are the Maratha Light Infantry, Rajput Regiment, Rajputana Rifles, Sikh Regiment, Punjab Regiment, Gorkha Rifles, Kumaon Regiment and many others. Each has its own history, traditions and contributions to India's military heritage. Guided by the ethos 'Seva Paramo Dharma' — Service Before Self — the Indian Army represents courage, discipline, sacrifice, brotherhood and unwavering service to the nation. This archive honours soldiers and contributors from every regiment, corps and branch, preserving the stories of those whose service and sacrifices deserve to be remembered.",
+  "coverImagePath": "https://static.toiimg.com/thumb/msid-121314443,width-1280,height-720,resizemode-4/121314443.jpg",
+  "coverImageAlt": "Indian Army soldiers standing in formation during an official military ceremony, representing the service and traditions of the Indian Army",
+  "coverImageCredit": "",
+  "coverImageLicense": "",
+  "folderFiles": [
+    {
+      "name": "Parachute Regiment",
+      "meta": "Airborne infantry and specialised forces trained for demanding airborne and special operations.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxer9ZELl9uh2pa6MYLDjS-7sdD3XZTPz6iT0FJFH_7A&s=10",
+      "description": "The Parachute Regiment is the airborne and special forces infantry formation of the Indian Army, trained for airborne insertion, special operations and high-risk missions. Its battalions include parachute and special forces units that operate across diverse terrains.",
+      "primaryFocus": "Airborne operations, special forces missions and rapid deployment",
+      "areasOfOperation": [
+        "Airborne and special operations theatres",
+        "High-risk contingency missions",
+        "Joint operations with other services"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1952 (as a regiment; airborne roots earlier)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Shatrujeet",
+      "keyResponsibilities": [
+        "Airborne assault and special operations",
+        "Rapid response in high-risk environments",
+        "Support to conventional operations when required"
+      ],
+      "capabilities": [
+        "Parachute insertion",
+        "Special forces tactics",
+        "High-mobility strike capability"
+      ],
+      "notableOperationalContexts": [
+        "Special operations and contingency deployments",
+        "Support in major Indian military campaigns"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Punjab Regiment",
+      "meta": "One of the oldest infantry regiments of the Indian Army, with a long history of military service.",
+      "imagePath": "https://upload.wikimedia.org/wikipedia/commons/7/73/Punjab_Regiment_Insignia_%28India%29.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "description": "The Punjab Regiment is among the oldest infantry regiments of the Indian Army, with a continuous history of service across major wars and operations. It remains one of the largest infantry regiments in the force.",
+      "primaryFocus": "Infantry combat, territorial defence and operational readiness",
+      "areasOfOperation": [
+        "Northern and western operational sectors",
+        "Conventional and counter-insurgency deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1761 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Sthal Wa Jal",
+      "keyResponsibilities": [
+        "Frontline infantry operations",
+        "Border and internal security deployments",
+        "Peace and wartime operational tasks"
+      ],
+      "capabilities": [
+        "Infantry warfare",
+        "Mountain and plains operations",
+        "Battalion-level combat readiness"
+      ],
+      "notableOperationalContexts": [
+        "1947-48, 1965, 1971 and later operations",
+        "Continuous peacetime and wartime service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Madras Regiment",
+      "meta": "A historic infantry regiment with origins dating back to the eighteenth century.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQAmALpbP60un4hASBtCb6mZ6LYI6QgdN_kkAGMjEH5aA&s=10",
+      "description": "The Madras Regiment is a historic infantry regiment with origins dating to the eighteenth century. It is among the oldest continuously serving infantry formations of the Indian Army.",
+      "primaryFocus": "Infantry operations and regimental combat service",
+      "areasOfOperation": [
+        "All-India infantry deployments",
+        "Border and internal security roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1758 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Swadharme Nidhanam Shreyaha",
+      "keyResponsibilities": [
+        "Infantry combat duties",
+        "Territorial and operational deployments",
+        "Regimental training and readiness"
+      ],
+      "capabilities": [
+        "Infantry manoeuvre warfare",
+        "Diverse terrain operations"
+      ],
+      "notableOperationalContexts": [
+        "Pre-independence and post-independence campaigns",
+        "Major wars and security operations"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "The Grenadiers",
+      "meta": "An established infantry regiment known for its distinguished military history and battlefield service.",
+      "imagePath": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/The_Grenadiers%2C_Indian_Army.svg/960px-The_Grenadiers%2C_Indian_Army.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "description": "The Grenadiers is a distinguished infantry regiment of the Indian Army with a long battlefield tradition. It has contributed personnel to major wars and gallantry actions in independent India.",
+      "primaryFocus": "Infantry combat and battlefield operations",
+      "areasOfOperation": [
+        "Western and northern fronts",
+        "Counter-insurgency and conventional theatres"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1778 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Sarvada Shaktishali",
+      "keyResponsibilities": [
+        "Frontline infantry engagements",
+        "Defensive and offensive land operations",
+        "Unit-level combat readiness"
+      ],
+      "capabilities": [
+        "Infantry assault and defence",
+        "Combined-arms cooperation"
+      ],
+      "notableOperationalContexts": [
+        "1965 and later wars",
+        "Known for gallantry actions including Param Vir Chakra recipients"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Maratha Light Infantry",
+      "meta": "A historic infantry regiment raised in 1768, with a distinguished record of service and sacrifice.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSExawNZ5ILpaMqd0evEuX_2z23obyl5YrBIhIXx5QDig&s",
+      "description": "The Maratha Light Infantry is one of the oldest infantry regiments of the Indian Army, raised in 1768. It has a long record of service, sacrifice and distinguished battlefield tradition.",
+      "primaryFocus": "Light infantry operations and combat deployments",
+      "areasOfOperation": [
+        "Mountain, plains and counter-insurgency sectors",
+        "All-India operational deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1768",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Duty, Honour, Courage",
+      "keyResponsibilities": [
+        "Light infantry combat roles",
+        "Border and security operations",
+        "Regimental warfighting readiness"
+      ],
+      "capabilities": [
+        "Light infantry mobility",
+        "Mountain and rugged-terrain operations"
+      ],
+      "notableOperationalContexts": [
+        "Major post-independence wars",
+        "Continuous service in peacetime and conflict"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Rajputana Rifles",
+      "meta": "One of the oldest rifle regiments of the Indian Army, with a long and distinguished military heritage.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQTen--AH3S7gkxjr35350dFaxjUwZvyFhHS3hN5JRMw&s=10",
+      "description": "The Rajputana Rifles is one of the oldest rifle regiments of the Indian Army, with a long and distinguished military heritage across multiple campaigns.",
+      "primaryFocus": "Rifle infantry combat and operational service",
+      "areasOfOperation": [
+        "Northern and western operational areas",
+        "Infantry and security deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1817 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Veer Bhogya Vasundhara",
+      "keyResponsibilities": [
+        "Infantry combat operations",
+        "Border defence and security tasks",
+        "Regimental readiness and training"
+      ],
+      "capabilities": [
+        "Rifle infantry tactics",
+        "Mountain and desert operations"
+      ],
+      "notableOperationalContexts": [
+        "1947-48 and subsequent wars",
+        "Longstanding regimental service record"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Rajput Regiment",
+      "meta": "A historic infantry regiment with a legacy of courage, military service and sacrifice.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTrHAAUTsLhpy9kzmAEjCu7UoROQz4cJ1JKE2k8XRKoA&s",
+      "description": "The Rajput Regiment is a historic infantry regiment of the Indian Army with a legacy of courage, military service and sacrifice across major operations.",
+      "primaryFocus": "Infantry combat and territorial defence",
+      "areasOfOperation": [
+        "Northern and eastern sectors",
+        "Conventional and counter-insurgency roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1778 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Veer Bhogya Vasundhara",
+      "keyResponsibilities": [
+        "Frontline infantry duties",
+        "Operational deployments across commands",
+        "Regimental combat preparedness"
+      ],
+      "capabilities": [
+        "Infantry warfare",
+        "High-altitude and plains operations"
+      ],
+      "notableOperationalContexts": [
+        "1947-48 Jammu and Kashmir operations",
+        "Subsequent national defence campaigns"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Jat Regiment",
+      "meta": "An infantry regiment with a long history of service in India's military campaigns.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhrQR3emZejkcve_Hv5kda_-5Ztr84mq5B_zfEI3N5IQ&s=10",
+      "description": "The Jat Regiment is an infantry regiment with a long history of service in India's military campaigns, known for combat roles across multiple theatres.",
+      "primaryFocus": "Infantry operations and battlefield service",
+      "areasOfOperation": [
+        "Western and northern fronts",
+        "Counter-insurgency deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1795 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Sangathan Va Veerta",
+      "keyResponsibilities": [
+        "Infantry combat engagements",
+        "Border and internal security duties",
+        "Unit readiness for war and peace"
+      ],
+      "capabilities": [
+        "Infantry assault and defence",
+        "Combined operational support"
+      ],
+      "notableOperationalContexts": [
+        "Major wars of independent India",
+        "Sustained peacetime operational service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Sikh Regiment",
+      "meta": "A distinguished infantry regiment with a long tradition of courage and battlefield service.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGY8MVzkP_efX2ur-NpTF242KxOWX5HHKH3QKrXDVUKg&s=10",
+      "description": "The Sikh Regiment is among the most decorated and distinguished infantry regiments of the Indian Army, with a long tradition of courage and battlefield service.",
+      "primaryFocus": "Infantry combat excellence and operational readiness",
+      "areasOfOperation": [
+        "High-altitude and plains theatres",
+        "Conventional and counter-insurgency sectors"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1846 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Nischey Kar Apni Jeet Karon",
+      "keyResponsibilities": [
+        "Frontline infantry operations",
+        "High-intensity combat deployments",
+        "Regimental warfighting and training"
+      ],
+      "capabilities": [
+        "Infantry warfare",
+        "Mountain combat readiness"
+      ],
+      "notableOperationalContexts": [
+        "All major wars of independent India",
+        "Numerous gallantry distinctions"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Sikh Light Infantry",
+      "meta": "An infantry regiment with its own history, traditions and contributions to the Indian Army.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHm1ptjX7uu7-F9tEpzVKv88erHyj3vTOZNS0MFlGQvg&s=10",
+      "description": "The Sikh Light Infantry is an infantry regiment with its own history, traditions and contributions to the Indian Army across peace and conflict.",
+      "primaryFocus": "Light infantry combat and mobility-focused operations",
+      "areasOfOperation": [
+        "Mountain and plains deployments",
+        "Internal security and conventional roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1941 (as a regiment in modern form)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Deg Teg Fateh",
+      "keyResponsibilities": [
+        "Light infantry combat duties",
+        "Operational deployments across commands",
+        "Regimental readiness"
+      ],
+      "capabilities": [
+        "Light infantry tactics",
+        "Rapid manoeuvre in difficult terrain"
+      ],
+      "notableOperationalContexts": [
+        "Post-independence wars and operations",
+        "Continued peacetime service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Dogra Regiment",
+      "meta": "A historic infantry regiment recognised for its distinguished military traditions.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_kBg7ICFpyOaiCtNoEp5b684JnrTVzNRsirVKcwhJyQ&s=10",
+      "description": "The Dogra Regiment is a historic infantry regiment recognised for its distinguished military traditions and service in India's defence history.",
+      "primaryFocus": "Infantry combat and mountain operations",
+      "areasOfOperation": [
+        "Northern mountain sectors",
+        "Conventional infantry deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1877 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Kartavyam Anvatma",
+      "keyResponsibilities": [
+        "Mountain infantry operations",
+        "Border defence roles",
+        "Regimental combat preparedness"
+      ],
+      "capabilities": [
+        "High-altitude infantry operations",
+        "Rugged-terrain warfare"
+      ],
+      "notableOperationalContexts": [
+        "Northern theatre operations",
+        "Major wars of independent India"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Garhwal Rifles",
+      "meta": "A rifle regiment with a long record of service in India's military history.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-dkFpfuGPEzgbHtWOMXs-vWtrEX74YhhcZQn2t0Q3yA&s=10",
+      "description": "The Garhwal Rifles is a rifle regiment with a long record of service in India's military history, particularly associated with mountain warfare traditions.",
+      "primaryFocus": "Mountain infantry and rifle regiment combat roles",
+      "areasOfOperation": [
+        "Himalayan and high-altitude sectors",
+        "All-India infantry deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1887 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Yudhaya Krit Nishchaya",
+      "keyResponsibilities": [
+        "Mountain combat operations",
+        "Border and security deployments",
+        "Regimental training and readiness"
+      ],
+      "capabilities": [
+        "High-altitude warfare",
+        "Rifle infantry tactics"
+      ],
+      "notableOperationalContexts": [
+        "Northern mountain operations",
+        "Major national defence campaigns"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Kumaon Regiment",
+      "meta": "A historic infantry regiment whose formation includes the Naga Regiment in the official parliamentary listing.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPqq4Jaxka41fmLYgN_m7lhX3DCLPvMJSeU7Brb71P0g&s",
+      "description": "The Kumaon Regiment is a historic infantry regiment of the Indian Army. Official parliamentary listings associate the Naga Regiment with this formation family. It has a distinguished record including Param Vir Chakra recipients.",
+      "primaryFocus": "Infantry combat, mountain warfare and regimental service",
+      "areasOfOperation": [
+        "High-altitude and northern sectors",
+        "Conventional and counter-insurgency roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1813 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Parakramo Vijayate",
+      "keyResponsibilities": [
+        "Frontline infantry operations",
+        "High-altitude defence tasks",
+        "Regimental combat readiness"
+      ],
+      "capabilities": [
+        "Mountain infantry operations",
+        "Sustained combat deployment"
+      ],
+      "notableOperationalContexts": [
+        "1947 Badgam action",
+        "1962 Rezang La and later campaigns"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Assam Regiment",
+      "meta": "An infantry regiment raised during the Second World War, with a distinguished record of service.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoj8GzJ7LnVa7Aj7rEhIWamLB0-km52hPbqWJt3Zr05w&s=10",
+      "description": "The Assam Regiment is an infantry regiment raised during the Second World War, with a distinguished record of service in India's eastern and other operational theatres.",
+      "primaryFocus": "Infantry operations in difficult and eastern terrain",
+      "areasOfOperation": [
+        "Eastern and northeastern sectors",
+        "Mountain and jungle operational environments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1941",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Assam Vikram",
+      "keyResponsibilities": [
+        "Infantry combat duties",
+        "Eastern theatre deployments",
+        "Operational and security tasks"
+      ],
+      "capabilities": [
+        "Jungle and mountain operations",
+        "Infantry manoeuvre warfare"
+      ],
+      "notableOperationalContexts": [
+        "Eastern front operations",
+        "Post-independence wars and security duties"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Bihar Regiment",
+      "meta": "An infantry regiment with a history of service in major military operations and national defence.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSauF2xnKHEJZ75J5zKgdFHwatk51SmIMiC97Kve26Fxw&s=10",
+      "description": "The Bihar Regiment is an infantry regiment with a history of service in major military operations and national defence tasks across India.",
+      "primaryFocus": "Infantry combat and operational deployments",
+      "areasOfOperation": [
+        "Eastern and all-India deployments",
+        "Conventional and counter-insurgency roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1941 (modern regimental formation)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Karam Hi Dharam",
+      "keyResponsibilities": [
+        "Frontline infantry service",
+        "Border and internal security operations",
+        "Regimental readiness"
+      ],
+      "capabilities": [
+        "Infantry warfare",
+        "Diverse-terrain operations"
+      ],
+      "notableOperationalContexts": [
+        "1971 and later operations",
+        "Continued peacetime and wartime service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Mahar Regiment",
+      "meta": "An infantry regiment with a distinguished history in India's military service.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_8bFsE5AsSCc32gx5RHG_1_SZPfLZxYj-JzfhKgTkWA&s",
+      "description": "The Mahar Regiment is an infantry regiment with a distinguished history in India's military service, contributing to national defence across multiple theatres.",
+      "primaryFocus": "Infantry combat and operational readiness",
+      "areasOfOperation": [
+        "All-India infantry deployments",
+        "Conventional and security roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1941 (as a regiment in modern form)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Yash Sidhi",
+      "keyResponsibilities": [
+        "Infantry combat duties",
+        "Operational deployments",
+        "Regimental training and preparedness"
+      ],
+      "capabilities": [
+        "Infantry operations",
+        "Sustained combat support"
+      ],
+      "notableOperationalContexts": [
+        "Post-independence wars and operations",
+        "IPKF and other deployments in later decades"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Jammu and Kashmir Rifles",
+      "meta": "An infantry regiment with a significant history in the defence of Jammu and Kashmir; the official parliamentary listing includes Ladakh Scouts with this entry.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu4jVCBY5By4jOSR4PtnUnq9rmJUXtU2d3bDV1TtQWKA&s",
+      "description": "The Jammu and Kashmir Rifles is an infantry regiment with a significant history in the defence of Jammu and Kashmir. Official parliamentary listings associate Ladakh Scouts with this entry family.",
+      "primaryFocus": "Mountain infantry and northern theatre operations",
+      "areasOfOperation": [
+        "Jammu and Kashmir sector",
+        "High-altitude northern deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1821 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Prashata Ranvirta",
+      "keyResponsibilities": [
+        "High-altitude infantry operations",
+        "Northern border defence roles",
+        "Regimental combat readiness"
+      ],
+      "capabilities": [
+        "Mountain warfare",
+        "High-altitude acclimatised operations"
+      ],
+      "notableOperationalContexts": [
+        "1947-48 and subsequent J&K operations",
+        "Kargil and high-altitude deployments"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "Jammu and Kashmir Light Infantry",
+      "meta": "An infantry regiment with an important role in India's northern defence formations.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4ZIEei4MmJf_fHIoZX1cWCW13A08F1URm38eASWPfHw&s=10",
+      "description": "The Jammu and Kashmir Light Infantry is an infantry regiment with an important role in India's northern defence formations and mountain operations.",
+      "primaryFocus": "Light infantry operations in northern theatres",
+      "areasOfOperation": [
+        "Jammu and Kashmir and northern sectors",
+        "High-altitude and counter-insurgency environments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1948 (origins; regiment status later consolidated)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Balidanam Vir Lakshanam",
+      "keyResponsibilities": [
+        "Northern theatre infantry duties",
+        "Counter-insurgency and conventional roles",
+        "Regimental readiness"
+      ],
+      "capabilities": [
+        "Mountain and light infantry tactics",
+        "High-altitude operations"
+      ],
+      "notableOperationalContexts": [
+        "J&K security and defence operations",
+        "Major northern campaigns"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "1 Gorkha Rifles",
+      "meta": "A Gorkha infantry regiment with a long history of military service.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGt369R2RidojbK_SLFdlnBoK29tzLlCytboVOYI_n3w&s=10",
+      "description": "The 1 Gorkha Rifles is a Gorkha infantry regiment of the Indian Army with a long history of military service and mountain warfare traditions.",
+      "primaryFocus": "Gorkha rifle infantry and mountain combat",
+      "areasOfOperation": [
+        "Mountain and high-altitude theatres",
+        "All-India infantry deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1815 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Kayar Hunu Bhanda Marnu Ramro",
+      "keyResponsibilities": [
+        "Mountain infantry operations",
+        "Frontline combat deployments",
+        "Regimental readiness"
+      ],
+      "capabilities": [
+        "Mountain warfare",
+        "Close-combat infantry excellence"
+      ],
+      "notableOperationalContexts": [
+        "Major wars of independent India",
+        "Continuous mountain operational service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "3 Gorkha Rifles",
+      "meta": "A historic Gorkha rifle regiment with a distinguished record of service.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRG_ArL2zlVBxzWCD_fTIz1z-YhDulJw4LTCcA5hHHJVA&s=10",
+      "description": "The 3 Gorkha Rifles is a historic Gorkha rifle regiment with a distinguished record of service in the Indian Army.",
+      "primaryFocus": "Gorkha infantry combat and mountain operations",
+      "areasOfOperation": [
+        "High-altitude and mountain sectors",
+        "Conventional infantry roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1815 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Kayar Hunu Bhanda Marnu Ramro",
+      "keyResponsibilities": [
+        "Mountain combat duties",
+        "Operational infantry deployments",
+        "Regimental warfighting readiness"
+      ],
+      "capabilities": [
+        "Mountain warfare",
+        "Rifle infantry tactics"
+      ],
+      "notableOperationalContexts": [
+        "Post-independence wars and operations",
+        "Sustained peacetime service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "4 Gorkha Rifles",
+      "meta": "A Gorkha rifle regiment with a long military heritage.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQr_k27mltZ3NVIBPyfQjepRclqKRWpn8zOBE1G7BPmHw&s=10",
+      "description": "The 4 Gorkha Rifles is a Gorkha rifle regiment with a long military heritage in the Indian Army.",
+      "primaryFocus": "Gorkha rifle infantry and operational combat roles",
+      "areasOfOperation": [
+        "Mountain theatres",
+        "All-India deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1857 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Kayar Hunu Bhanda Marnu Ramro",
+      "keyResponsibilities": [
+        "Infantry combat operations",
+        "Mountain and rugged-terrain duties",
+        "Regimental readiness"
+      ],
+      "capabilities": [
+        "Mountain infantry operations",
+        "Close-quarters combat proficiency"
+      ],
+      "notableOperationalContexts": [
+        "Major national defence campaigns",
+        "Continuous regimental service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "5 Gorkha Rifles",
+      "meta": "A Gorkha rifle regiment with a distinguished history of service.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtEytCumr96fWrDqJlaAzpU5lrbZqjlvWzyXwqmLNX2A&s=10",
+      "description": "The 5 Gorkha Rifles is a Gorkha rifle regiment with a distinguished history of service in peacetime and conflict.",
+      "primaryFocus": "Gorkha infantry combat and mountain warfare",
+      "areasOfOperation": [
+        "High-altitude sectors",
+        "Conventional and contingency deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1858 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Kayar Hunu Bhanda Marnu Ramro",
+      "keyResponsibilities": [
+        "Frontline infantry roles",
+        "Mountain operational tasks",
+        "Regimental combat preparedness"
+      ],
+      "capabilities": [
+        "Mountain warfare",
+        "Rifle infantry excellence"
+      ],
+      "notableOperationalContexts": [
+        "Post-independence wars",
+        "Sustained operational service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "8 Gorkha Rifles",
+      "meta": "A historic Gorkha rifle regiment known for its military traditions and service.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsKYog8Z5ZaOrT7O0HMhPk-cjm8C_KUIYG_qzNYE_s3Q&s=10",
+      "description": "The 8 Gorkha Rifles is a historic Gorkha rifle regiment known for its military traditions and service to the nation.",
+      "primaryFocus": "Gorkha infantry operations and mountain combat",
+      "areasOfOperation": [
+        "Mountain and high-altitude theatres",
+        "All-India infantry roles"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1824 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Kayar Hunu Bhanda Marnu Ramro",
+      "keyResponsibilities": [
+        "Mountain infantry combat",
+        "Operational deployments",
+        "Regimental readiness and training"
+      ],
+      "capabilities": [
+        "High-altitude operations",
+        "Close combat infantry skills"
+      ],
+      "notableOperationalContexts": [
+        "Major wars and security operations",
+        "Continuous peacetime service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "9 Gorkha Rifles",
+      "meta": "A Gorkha rifle regiment with a long record of service in the Indian Army.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvWS4Hh_3I0TPLBsGn_H0cDkr7dhjPDFoxQjQ4zGbyRA&s",
+      "description": "The 9 Gorkha Rifles is a Gorkha rifle regiment with a long record of service in the Indian Army across multiple theatres.",
+      "primaryFocus": "Gorkha rifle infantry and operational deployments",
+      "areasOfOperation": [
+        "Mountain sectors",
+        "Conventional infantry theatres"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1817 (regimental lineage)",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Kayar Hunu Bhanda Marnu Ramro",
+      "keyResponsibilities": [
+        "Infantry combat duties",
+        "Mountain warfare tasks",
+        "Regimental preparedness"
+      ],
+      "capabilities": [
+        "Mountain infantry tactics",
+        "Rifle combat proficiency"
+      ],
+      "notableOperationalContexts": [
+        "Post-independence campaigns",
+        "Sustained operational service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    },
+    {
+      "name": "11 Gorkha Rifles",
+      "meta": "A Gorkha rifle regiment raised after independence, with its own regimental identity and traditions.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTC0Filb9fAaw_pNMlboL0p6_UDKTZpo8iiIR9lnNu1SQ&s=10",
+      "description": "The 11 Gorkha Rifles is a Gorkha rifle regiment raised after independence, with its own regimental identity and traditions within the Indian Army.",
+      "primaryFocus": "Gorkha infantry combat and post-independence operational service",
+      "areasOfOperation": [
+        "Mountain and high-altitude sectors",
+        "All-India infantry deployments"
+      ],
+      "officialWebsite": "https://indianarmy.nic.in/",
+      "established": "1948",
+      "headquarters": "Integrated Headquarters of MoD (Army), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Yatraham Vijayastatra",
+      "keyResponsibilities": [
+        "Frontline infantry operations",
+        "Mountain combat roles",
+        "Regimental readiness"
+      ],
+      "capabilities": [
+        "Mountain warfare",
+        "Infantry assault and defence"
+      ],
+      "notableOperationalContexts": [
+        "Post-independence wars including Kargil-era operations",
+        "Ongoing peacetime service"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable information is issued through official Indian Army and Ministry of Defence channels."
+    }
+  ],
+  "sourceReferences": [
+    {
+      "title": "Army Regiments - Ministry of Defence, Government of India",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1780094&lang=2&reg=3",
+      "type": "Official Government Parliamentary Response",
+      "supports": "The official list of Indian Army infantry regiments, their years of raising, and the government's recruitment policy."
+    },
+    {
+      "title": "Lok Sabha Unstarred Question No. 2113 - Army Regiments",
+      "url": "https://sansad.in/getFile/loksabhaquestions/annex/177/AU2113.pdf?source=pqals",
+      "type": "Ministry of Defence - Parliamentary Document",
+      "supports": "The official parliamentary answer concerning infantry regiments, including Maratha Light Infantry, Rajput Regiment, Rajputana Rifles and the Gorkha Rifles."
+    },
+    {
+      "title": "The Gazette of India - Army Regimental Records",
+      "url": "https://egazette.gov.in/WriteReadData/2020/221249.pdf",
+      "type": "Official Government Gazette",
+      "supports": "Official references to regimental identities including Maratha Light Infantry, Rajputana Rifles, Rajput Regiment and other infantry formations."
+    },
+    {
+      "title": "Ministry of Defence - Annual Report 2024–25",
+      "url": "https://www.dodmod.gov.in/static/uploads/2026/02/09e57ee6fe0839b19ae2c8ff7c871246.pdf",
+      "type": "Official Ministry of Defence Report",
+      "supports": "The Indian Army's organisation, development, modernisation and institutional responsibilities."
+    },
+    {
+      "title": "Indian Army Day - Ministry of Defence",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2024/jan/doc2024115298901.pdf",
+      "type": "Official Government Publication",
+      "supports": "The significance of 15 January, General K. M. Cariappa's appointment in 1949 and the Indian Army's historical development."
+    },
+    {
+      "title": "Indian Army - Official Government Identity and Motto",
+      "url": "https://www.presentations.gov.in/logos/india-army/",
+      "type": "Government of India - National Portal",
+      "supports": "The Indian Army's institutional identity, land-based defence role and motto."
+    },
+    {
+      "title": "Beyond Battlefield: Indian Armed Forces in Humanitarian Assistance and Disaster Relief",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2228319&lang=1&reg=3",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "Humanitarian assistance, rescue operations, medical aid and disaster relief contributions."
+    }
+  ]
+}

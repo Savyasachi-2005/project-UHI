@@ -1,0 +1,179 @@
+
+{
+  "serviceId": "CAPF",
+  "title": "Central Armed Police Forces",
+  "subtitle": "Guardians of the Nation. Protectors of Its People.",
+  "description": "Beyond the frontiers guarded by the armed forces, thousands of men and women serve across India's borders, communities and critical institutions. The Central Armed Police Forces stand on the front lines of border security, internal security, counter-insurgency, infrastructure protection and public safety. From the difficult terrain of the Himalayas to remote border outposts and sensitive installations, their service is an essential part of India's security. This archive honours the courage, commitment and sacrifices of CAPF personnel whose stories deserve to be remembered.",
+  "coverImagePath": "https://www.indiasentinels.com/post_uploads/6dbd809e10fa1a7de9ef44f5ca7ea0de09225144.jpg",
+  "coverImageAlt": "Indian Central Armed Police Forces personnel standing in formation during an official ceremony",
+  "coverImageCredit": "indiasentinels",
+  "coverImageLicense": "",
+  "folderFiles": [
+    {
+      "name": "Border Security Force (BSF)",
+      "meta": "Guardians of India's borders with Pakistan and Bangladesh",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3NhrAeK5RoawySZS1LPRwSoGofoVoXnDBKLbRfFanag&s=10",
+      "description": "The BSF is India's primary border-guarding force on the Pakistan and Bangladesh fronts. It plays a key role in border surveillance, anti-infiltration operations, anti-smuggling missions, and maintaining border peace.",
+      "primaryFocus": "International border security, anti-infiltration, anti-smuggling",
+      "areasOfOperation": ["India-Pakistan border", "India-Bangladesh border", "border outposts and riverine sectors"],
+      "officialWebsite": "https://bsf.gov.in/",
+      "established": "1965",
+      "headquarters": "New Delhi, India",
+      "parentMinistry": "Ministry of Home Affairs",
+      "motto": "Duty Unto Death",
+      "keyResponsibilities": [
+        "Peacetime border guarding and surveillance",
+        "Anti-infiltration and anti-smuggling operations",
+        "Border fencing and outpost security coordination"
+      ],
+      "capabilities": [
+        "Riverine border patrol",
+        "Specialized border intelligence support",
+        "Rapid mobilization in border incidents"
+      ],
+      "notableOperationalContexts": [
+        "Sensitive western and eastern border sectors",
+        "Cross-border infiltration prevention grids"
+      ],
+      "officialSocialOrPublicInfo": "Updates and public notifications are published through official MHA/BSF channels."
+    },
+    {
+      "name": "Central Reserve Police Force (CRPF)",
+      "meta": "Serving internal security, counter-insurgency and public safety",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStuSS8UnJa6tt2d6oIte3-rhquinQtlah7hERnrBa9IQ&s=10",
+      "description": "The CRPF is one of India's largest internal security forces. It supports law and order duties, counter-insurgency operations, anti-Naxal deployments, election security and rapid response tasks across states.",
+      "primaryFocus": "Internal security, counter-insurgency, law and order support",
+      "areasOfOperation": ["All-India deployment", "insurgency-affected regions", "election and public order zones"],
+      "officialWebsite": "https://crpf.gov.in/",
+      "established": "1939 (as Crown Representative's Police), reorganized post-independence",
+      "headquarters": "New Delhi, India",
+      "parentMinistry": "Ministry of Home Affairs",
+      "motto": "Service and Loyalty",
+      "keyResponsibilities": [
+        "Aid to civil administration and law-and-order support",
+        "Counter-insurgency and anti-extremism deployments",
+        "Election security and strategic area domination"
+      ],
+      "capabilities": [
+        "Large-scale battalion deployment model",
+        "Specialized units for high-threat environments",
+        "Rapid reinforcement for internal crises"
+      ],
+      "notableOperationalContexts": [
+        "Left-wing extremism affected districts",
+        "J&K and other insurgency-sensitive regions"
+      ],
+      "officialSocialOrPublicInfo": "Public announcements are issued via official CRPF and MHA channels."
+    },
+    {
+      "name": "Central Industrial Security Force (CISF)",
+      "meta": "Protecting critical infrastructure, airports and national installations",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzTsSJyPLf2quLaaQWfBW6SBnTwRugzt5xrmOvEdu49w&s=10",
+      "description": "The CISF is tasked with securing critical national infrastructure, including airports, metro systems, ports, power and energy assets, and major government/strategic facilities.",
+      "primaryFocus": "Critical infrastructure and installation security",
+      "areasOfOperation": ["airports", "metro and transport infrastructure", "strategic industrial installations"],
+      "officialWebsite": "https://cisf.gov.in/",
+      "established": "1969",
+      "headquarters": "New Delhi, India",
+      "parentMinistry": "Ministry of Home Affairs",
+      "motto": "Protection and Security",
+      "keyResponsibilities": [
+        "Security of airports and aviation-sensitive zones",
+        "Protection of PSUs and strategic industrial units",
+        "Security audits and access-control support"
+      ],
+      "capabilities": [
+        "Specialized infrastructure security procedures",
+        "Technical screening and controlled-perimeter operations",
+        "Disaster and emergency response support at protected sites"
+      ],
+      "notableOperationalContexts": [
+        "Civil aviation hubs",
+        "Energy, transport and industrial strategic assets"
+      ],
+      "officialSocialOrPublicInfo": "Public advisories and updates are shared by CISF and MHA."
+    },
+    {
+      "name": "Indo-Tibetan Border Police (ITBP)",
+      "meta": "Guardians of India's Himalayan frontier along the border with China",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLxZGY4n0eLXcwN85kos-pp3e2BMEL4_7e-N_xSu0WuA&s=10",
+      "description": "The ITBP secures India's high-altitude Himalayan border sectors and operates in extreme terrain and weather. It is also known for mountain warfare capability, disaster response and high-altitude rescue support.",
+      "primaryFocus": "High-altitude border guarding and mountain operations",
+      "areasOfOperation": ["India-China border sectors", "high-altitude Himalayan posts", "mountain disaster support"],
+      "officialWebsite": "https://itbpolice.nic.in/",
+      "established": "1962",
+      "headquarters": "New Delhi, India",
+      "parentMinistry": "Ministry of Home Affairs",
+      "motto": "Shaurya - Dridhata - Karm Nishtha",
+      "keyResponsibilities": [
+        "Guarding high-altitude border posts",
+        "Long-range patrols in extreme mountain terrain",
+        "Border intelligence and observation support"
+      ],
+      "capabilities": [
+        "High-altitude acclimatized units",
+        "Mountain rescue and disaster response",
+        "Cold-weather survival and logistics expertise"
+      ],
+      "notableOperationalContexts": [
+        "Himalayan frontier deployment",
+        "Avalanche and mountain emergency response"
+      ],
+      "officialSocialOrPublicInfo": "Official communications are available through ITBP and MHA portals."
+    },
+    {
+      "name": "Sashastra Seema Bal (SSB)",
+      "meta": "Guarding India's borders with Nepal and Bhutan",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiMLT7FO760kBxzZbfDO-w3zy--ou9JSWDZCUAHUUI9Q&s=10",
+      "description": "The SSB is responsible for guarding India's borders with Nepal and Bhutan. Its role includes border vigilance, trans-border crime prevention, and confidence building with border communities.",
+      "primaryFocus": "Border guarding, cross-border vigilance, community interface",
+      "areasOfOperation": ["India-Nepal border", "India-Bhutan border", "border community zones"],
+      "officialWebsite": "https://ssb.gov.in/",
+      "established": "1963 (as Special Service Bureau; later restructured as SSB)",
+      "headquarters": "New Delhi, India",
+      "parentMinistry": "Ministry of Home Affairs",
+      "motto": "Service, Security and Brotherhood",
+      "keyResponsibilities": [
+        "Guarding open and sensitive border stretches",
+        "Countering trans-border crime and illegal movement",
+        "Local population engagement in border districts"
+      ],
+      "capabilities": [
+        "Community-linked border vigilance",
+        "Foot/mobile patrol systems in difficult terrain",
+        "Border intelligence support"
+      ],
+      "notableOperationalContexts": [
+        "India-Nepal border belt",
+        "India-Bhutan border districts"
+      ],
+      "officialSocialOrPublicInfo": "Public-facing updates are posted on official SSB and MHA channels."
+    }
+  ],
+  "sourceReferences": [
+    {
+      "title": "Ministry of Home Affairs - Police-II Division",
+      "url": "https://www.mha.gov.in/police-ii-division",
+      "type": "Official Government Source",
+      "supports": "Administrative information about CAPFs and other forces under the Ministry of Home Affairs."
+    },
+    {
+      "title": "Ministry of Home Affairs - Annual Report 2021-22",
+      "url": "https://www.mha.gov.in/sites/default/files/AnnualReport202122_24112022%5B1%5D.pdf",
+      "type": "Official Government Report",
+      "supports": "Identifies the five formally designated Central Armed Police Forces and describes their broad responsibilities."
+    },
+    {
+      "title": "Bharat Ke Veer - About Us",
+      "url": "https://bharatkeveer.gov.in/about",
+      "type": "Ministry of Home Affairs Initiative",
+      "supports": "Overview of the roles of various forces and support for the families of personnel killed in action."
+    },
+    {
+      "title": "Press Information Bureau - Modernization of CAPF",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2155639",
+      "type": "Official Government Release",
+      "supports": "Government information on modernization initiatives covering CAPFs and associated forces."
+    }
+  ]
+}

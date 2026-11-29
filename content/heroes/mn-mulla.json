@@ -1,0 +1,71 @@
+{
+  "slug": "mn-mulla",
+  "fullName": "Mahendra Nath Mulla",
+  "rank": "Captain",
+  "serviceId": "indian-navy",
+  "unit": "INS Khukri",
+  "state": "Uttar Pradesh",
+  "historicalPeriod": "1971",
+  "award": {
+    "name": "Maha Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awardee/3855"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKdd3CEaoXQqmEegQOaCRV2cHaqlq9vdWSfiY_IviNkA&s=10",
+  "portraitImageAlt": "Portrait of Captain Mahendra Nath Mulla, Maha Vir Chakra recipient and Commanding Officer of INS Khukri",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Captain Mahendra Nath Mulla, Commanding Officer of INS Khukri, went down with his ship on 9 December 1971 after supervising the rescue of his crew. He was awarded the Maha Vir Chakra posthumously for conspicuous gallantry and dedication.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Naval Command",
+      "content": "Mahendra Nath Mulla served in the Indian Navy and commanded INS Khukri during the 1971 Indo-Pakistan War. As senior officer of a frigate squadron in the North Arabian Sea, he was tasked with locating and destroying an enemy submarine.",
+      "sources": [
+        {
+          "title": "Gallantry Awards – Captain Mahendra Nath Mulla",
+          "url": "https://gallantryawards.gov.in/awardee/3855",
+          "publisher": "Ministry of Defence",
+          "notes": "Official MVC profile, unit and war details"
+        },
+        {
+          "title": "PIB – Tribute to INS Khukri",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898466",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms sinking date, casualties and MVC award"
+        }
+      ]
+    },
+    {
+      "id": "ins-khukri",
+      "heading": "INS Khukri – 9 December 1971",
+      "content": "On the night of 9 December 1971, INS Khukri was hit by enemy torpedoes and began to sink. Captain Mulla supervised rescue arrangements calmly and methodically, refused to save himself by giving his own life-saving gear to a sailor, and returned to the bridge to continue rescue operations. He was last seen going down with his ship. Eighteen officers and 176 sailors were lost. Captain Mulla was awarded the Maha Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "Gallantry Awards – Captain Mahendra Nath Mulla",
+          "url": "https://gallantryawards.gov.in/awardee/3855",
+          "publisher": "Ministry of Defence",
+          "notes": "Official citation details and award date"
+        },
+        {
+          "title": "PIB – Tribute to INS Khukri",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898466",
+          "publisher": "Press Information Bureau",
+          "notes": "Official remembrance of Khukri crew and Captain Mulla"
+        },
+        {
+          "title": "INS Khukri Memorial – Diu",
+          "url": "https://diu.gov.in/tourist-place/ins-khukri/",
+          "publisher": "Government of India – Diu District",
+          "notes": "Memorial account of the sinking and sacrifice"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Maha Vir Chakra",
+    "Indian Navy",
+    "INS Khukri",
+    "1971",
+    "Arabian Sea"
+  ]
+}

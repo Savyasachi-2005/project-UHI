@@ -1,0 +1,65 @@
+{
+  "slug": "abdul-hamid",
+  "fullName": "Abdul Hamid",
+  "rank": "Company Quarter Master Havildar",
+  "serviceId": "indian-army",
+  "unit": "4th Battalion, The Grenadiers",
+  "state": "Uttar Pradesh",
+  "historicalPeriod": "1965",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5bne7wT5WYdXLShGth5Gpy6eMFy9P7INu-8MQLwZSpg&s=10",
+  "portraitImageAlt": "Portrait of Company Quarter Master Havildar Abdul Hamid, Param Vir Chakra recipient of 1965",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Company Quarter Master Havildar Abdul Hamid destroyed enemy tanks at close range in the Khem Karan sector on 10 September 1965. His recoilless-gun action at Asal Uttar remains one of the most celebrated anti-tank stands of the Indian Army.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Soldier of The Grenadiers",
+      "content": "Abdul Hamid served with the 4th Battalion of The Grenadiers. During the 1965 Indo-Pakistan War he was deployed in the western sector, where armour battles around Khem Karan tested Indian defensive positions.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC profile listing"
+        },
+        {
+          "title": "PIB – Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official summary of Khem Karan tank action"
+        }
+      ]
+    },
+    {
+      "id": "asal-uttar",
+      "heading": "Action at Asal Uttar / Khem Karan",
+      "content": "On 10 September 1965, CQMH Abdul Hamid countered a major Pakistani tank assault in the Khem Karan sector. Braving intense shelling, he manoeuvred his recoilless gun to destroy multiple enemy tanks at close range. Even after being targeted by heavy fire, he continued fighting until mortally wounded. He was awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "PIB – Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official description of tank-destroying action"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms CQMH Abdul Hamid as PVC awardee"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "The Grenadiers",
+    "1965",
+    "Asal Uttar",
+    "Anti-tank"
+  ]
+}

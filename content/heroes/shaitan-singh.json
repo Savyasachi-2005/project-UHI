@@ -1,0 +1,65 @@
+{
+  "slug": "shaitan-singh",
+  "fullName": "Shaitan Singh",
+  "rank": "Major",
+  "serviceId": "indian-army",
+  "unit": "13th Battalion, Kumaon Regiment",
+  "state": "Rajasthan",
+  "historicalPeriod": "1962",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_jHaUimX7O2fUxBdMz4LOj1YJKLzqRWgaJuhJjDOVdw&s=10",
+  "portraitImageAlt": "Portrait of Major Shaitan Singh, Param Vir Chakra recipient of the Battle of Rezang La",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Major Shaitan Singh commanded C Company of 13 Kumaon at Rezang La in November 1962. Outnumbered and fighting in extreme high-altitude conditions, he and his men held their ground in one of the most remembered last stands of the Indian Army.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Service and Command",
+      "content": "Major Shaitan Singh served with the Kumaon Regiment and commanded C Company of 13 Kumaon during the 1962 conflict in Ladakh. His leadership at Rezang La became a defining chapter of that war for the Indian Army.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC awardee listing"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Major Shaitan Singh as a PVC awardee"
+        }
+      ]
+    },
+    {
+      "id": "rezang-la",
+      "heading": "Battle of Rezang La",
+      "content": "On 18 November 1962, C Company under Major Shaitan Singh defended Rezang La against a much larger attacking force in freezing high-altitude conditions. Moving from position to position under fire to rally his men, he continued to lead despite being wounded. He was killed in action. For exceptional courage and leadership, he was awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "National War Memorial – Param Yoddhas",
+          "url": "https://nationalwarmemorial.gov.in/param-yoddhas",
+          "publisher": "National War Memorial",
+          "notes": "Memorial recognition of PVC recipients"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Official PVC awardee confirmation"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Kumaon Regiment",
+    "Rezang La",
+    "1962",
+    "Ladakh"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "serviceId": "indian-navy",
+  "title": "INDIAN NAVY",
+  "subtitle": "Guardians of the seas. Protectors of our maritime destiny.",
+  "description": "The Indian Navy is the maritime arm of the Indian Armed Forces, responsible for protecting India's maritime interests, safeguarding its coastline and securing the sea routes essential to the nation's security, trade and prosperity. Its institutional history traces its origins to 1612, when the East India Company's Marine was established. Following several transformations through the Indian Marine, Royal Indian Marine and Royal Indian Navy, the service became the Indian Navy when India became a Republic on 26 January 1950. Since independence, the Navy has developed into a modern blue-water force operating aircraft carriers, destroyers, frigates, submarines, naval aircraft and specialised maritime units. It played significant roles in the liberation of Goa in 1961 and the Indo-Pakistan wars of 1965 and 1971. During the 1971 war, Operation Trident struck Karachi harbour on the night of 4–5 December, marking one of the most significant naval operations in India's military history. The Navy also played an important role in the eastern theatre through naval operations supporting the liberation of Bangladesh. Its responsibilities extend beyond conventional warfare to maritime surveillance, anti-piracy operations, anti-submarine warfare, maritime interdiction, amphibious operations, protection of offshore assets, humanitarian assistance, disaster relief and evacuation of Indian citizens from overseas crises. Its Marine Commandos, popularly known as MARCOS, undertake specialised maritime and special operations. Naval aviators, submarine crews, divers, hydrographers, engineers, medical professionals and countless sailors and technical personnel work together to maintain operational readiness across the seas. From protecting merchant shipping in the Indian Ocean to rescuing people in distress and delivering humanitarian assistance to neighbouring countries, the Indian Navy serves as a first responder in many maritime emergencies. Guided by the motto 'Sam No Varunah' — 'May the Ocean God be Auspicious unto Us' — the Indian Navy represents courage, vigilance, professionalism and an enduring commitment to the nation. This archive honours the admirals, officers, sailors, submariners, aviators, MARCOS personnel and other naval contributors whose service, courage and sacrifices have shaped India's maritime history, including those whose stories remain less widely remembered.",
+  "coverImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzSJb5qzhsbEvWrkD97gNVFBlRksg-nHv5N6J2SEDvq8VdnFxY2Mi729zz&s=10",
+  "coverImageAlt": "Indian Navy aircraft carrier and naval warships sailing in formation across the open sea, representing India's maritime strength and naval heritage",
+  "coverImageCredit": "",
+  "coverImageLicense": "",
+  "folderFiles": [
+    {
+      "name": "Surface Fleet & Submarine Arm",
+      "meta": "The sailors, officers and crews serving aboard aircraft carriers, destroyers, frigates, corvettes, patrol vessels and submarines. Their responsibilities include maritime defence, fleet operations, anti-submarine warfare, sea surveillance and protection of India's maritime interests.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv76RyZO9zEunqUSjh5MVu6YVSMA_EdCrCfTL3y9qZUzjiSoWUtbFrnDJZ&s=10",
+      "description": "This component represents the backbone of Indian naval power at sea: surface warships and the submarine arm. Officers and sailors serve aboard aircraft carriers, destroyers, frigates, corvettes, patrol vessels and submarines to defend India's maritime interests, conduct fleet operations, deter threats and protect vital sea lanes of communication across the Indian Ocean Region.",
+      "primaryFocus": "Fleet operations, maritime defence, anti-submarine warfare and sea control",
+      "areasOfOperation": [
+        "Indian Ocean Region and adjoining seas",
+        "Western and Eastern Naval Command theatres",
+        "Coastal approaches, EEZ and blue-water operating areas"
+      ],
+      "officialWebsite": "https://indiannavy.nic.in/",
+      "established": "Naval lineage from 1612; designated Indian Navy from 26 January 1950",
+      "headquarters": "Integrated Headquarters of MoD (Navy), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Sam No Varunah (May the Ocean God be Auspicious unto Us)",
+      "keyResponsibilities": [
+        "Defend India's maritime frontiers and sea lines of communication",
+        "Conduct surface and subsurface fleet operations in peace and conflict",
+        "Perform anti-submarine warfare, maritime surveillance and sea denial/control tasks",
+        "Protect offshore assets and support joint maritime security missions"
+      ],
+      "capabilities": [
+        "Carrier, destroyer, frigate and corvette fleet operations",
+        "Submarine patrol and undersea warfare",
+        "Maritime interdiction and multi-domain naval readiness"
+      ],
+      "notableOperationalContexts": [
+        "Liberation of Goa (1961)",
+        "1965 and 1971 Indo-Pakistan wars",
+        "Operation Trident (4–5 December 1971)",
+        "Anti-piracy and maritime security deployments in the Indian Ocean"
+      ],
+      "officialSocialOrPublicInfo": "Fleet and operational updates are selectively released through official Indian Navy and Ministry of Defence channels."
+    },
+    {
+      "name": "Naval Aviation & MARCOS",
+      "meta": "Naval pilots, aviation crews, helicopter and maritime reconnaissance specialists, divers and Marine Commandos who conduct naval aviation, amphibious operations, specialised maritime missions, reconnaissance and counter-terrorism operations.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3s-vr8IBmiCe1pHzftXKurmgkQv8ppSxksBPuVjXsdg&s=10",
+      "description": "This component covers naval aviation and the Marine Commando Force (MARCOS). Naval pilots and aviation crews operate fixed-wing and rotary-wing aircraft for maritime reconnaissance, strike support, anti-submarine warfare and shipborne air operations. MARCOS undertake specialised maritime, amphibious and counter-terrorism missions, forming a critical special-operations capability of the Indian Navy.",
+      "primaryFocus": "Naval aviation, amphibious special operations, maritime reconnaissance and counter-terrorism",
+      "areasOfOperation": [
+        "Carrier and shipborne aviation environments",
+        "Coastal, island and littoral special-operations zones",
+        "High-risk maritime and amphibious mission theatres"
+      ],
+      "officialWebsite": "https://indiannavy.nic.in/",
+      "established": "Naval aviation evolved post-independence; MARCOS raised as the Navy's specialised marine commando force",
+      "headquarters": "Integrated Headquarters of MoD (Navy), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Sam No Varunah (May the Ocean God be Auspicious unto Us)",
+      "keyResponsibilities": [
+        "Conduct maritime air operations from ships and shore bases",
+        "Provide reconnaissance, anti-submarine and strike support from the air",
+        "Execute specialised maritime and amphibious special operations",
+        "Support counter-terrorism, boarding and high-risk contingency missions"
+      ],
+      "capabilities": [
+        "Shipborne and shore-based naval aviation",
+        "Helicopter and maritime reconnaissance operations",
+        "MARCOS special operations, diving and amphibious assault skills"
+      ],
+      "notableOperationalContexts": [
+        "1971 eastern theatre naval air operations from INS Vikrant",
+        "Specialised maritime and amphibious missions",
+        "Anti-piracy boarding and high-risk contingency responses"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable aviation and MARCOS details are shared selectively via official Navy and MoD communications."
+    },
+    {
+      "name": "Naval Support, Hydrography & Humanitarian Operations",
+      "meta": "The engineers, technical personnel, hydrographers, medical teams, logistics specialists and rescue crews who sustain naval operations, map maritime waters, support disaster relief, evacuate civilians and save lives at sea.",
+      "imagePath": "https://aniportalimages.s3.amazonaws.com/media/details/ANI-20251208093704.jpeg",
+      "description": "This component highlights the enabling arms of the Indian Navy: engineering and technical support, hydrography, medical care, logistics and humanitarian response. These personnel keep fleets operational, chart maritime waters, sustain long deployments and serve as first responders for medical evacuations, disaster relief and civilian assistance across the Indian Ocean Region.",
+      "primaryFocus": "Fleet sustainment, hydrography, medical evacuation, HADR and maritime rescue",
+      "areasOfOperation": [
+        "Naval bases, dockyards and logistics hubs",
+        "Charted coastal and open-ocean survey areas",
+        "Disaster-hit and crisis zones requiring maritime humanitarian response"
+      ],
+      "officialWebsite": "https://indiannavy.nic.in/",
+      "established": "Support, hydrographic and humanitarian roles developed continuously with the modern Indian Navy",
+      "headquarters": "Integrated Headquarters of MoD (Navy), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Sam No Varunah (May the Ocean God be Auspicious unto Us)",
+      "keyResponsibilities": [
+        "Sustain ships, submarines and aircraft through engineering and logistics support",
+        "Conduct hydrographic surveys and maritime charting",
+        "Provide medical care, MEDEVAC and rescue assistance at sea",
+        "Deliver humanitarian assistance, disaster relief and overseas evacuation support"
+      ],
+      "capabilities": [
+        "Dockyard, engineering and technical fleet sustainment",
+        "Hydrographic survey and navigational chart production support",
+        "Helicopter MEDEVAC, HADR and rapid maritime relief response"
+      ],
+      "notableOperationalContexts": [
+        "Anti-piracy rescues and merchant-vessel assistance (including MV Ruen and related ops)",
+        "Medical evacuations from ships at sea",
+        "Humanitarian assistance and disaster relief missions in the Indian Ocean Region"
+      ],
+      "officialSocialOrPublicInfo": "HADR, rescue and support mission highlights are published through official Indian Navy and PIB releases when releasable."
+    }
+  ],
+  "sourceReferences": [
+    {
+      "title": "Indian Navy - National War Memorial",
+      "url": "https://nationalwarmemorial.org/Bharat/Indian_Navy",
+      "type": "Official Memorial and Historical Reference",
+      "supports": "The Indian Navy's organisational structure, naval commands, fleets, submarine arm, naval aviation, training institutions and Marine Commando Force (MARCOS)."
+    },
+    {
+      "title": "The Indian Navy - Armed Forces Today",
+      "url": "https://digital.nios.ac.in/content/375en/14.pdf",
+      "type": "National Institute of Open Schooling - Government Educational Resource",
+      "supports": "The historical evolution, origins, motto, organisational structure and military, diplomatic and constabulary roles of the Indian Navy."
+    },
+    {
+      "title": "New Design of the President's Standard and Colour, and the Indian Navy Crest Unveiled",
+      "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1880977&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The Indian Navy's official motto Sam No Varunah, its Vedic meaning, naval crest, President's Standard and President's Colour."
+    },
+    {
+      "title": "December 4 is a Day Written in Gold Letters in Indian Navy's History",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1880672&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The significance of Navy Day on 4 December and Operation Trident during the 1971 Indo-Pakistan War."
+    },
+    {
+      "title": "Navy Day 2020 at Andaman and Nicobar Command",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1678195&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The 1971 naval operations, missile attacks against Karachi and the contribution of INS Vikrant's aircraft to operations in the eastern theatre."
+    },
+    {
+      "title": "Anti-Piracy Operations Against Pirate Ship MV Ruen by Indian Navy",
+      "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2015285&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The Indian Navy's March 2024 anti-piracy operation, the rescue of 17 crew members and the release of MV Ruen from Somali pirates."
+    },
+    {
+      "title": "Indian Navy's Mission Deployed Platform Responds to a Maritime Incident in the Gulf of Aden",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1997275&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The January 2024 assistance provided by INS Visakhapatnam to MV Genco Picardy following a drone attack and the use of naval explosive ordnance disposal specialists."
+    },
+    {
+      "title": "Indian Navy and Coast Guard Carry Out Daring MEDEVAC Operation at Sea",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2113906&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The March 2025 medical evacuation of injured merchant vessel crew members by an Indian Navy Sea King helicopter operating from INS Vikrant."
+    },
+    {
+      "title": "INS Sharda Awarded On-the-Spot Unit Citation for Anti-Piracy Operations",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2017331&lang=2&reg=3",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The February 2024 rescue of 19 crew members from the hijacked fishing vessel Omari and the recognition of INS Sharda's crew."
+    },
+    {
+      "title": "Indian Navy Gearing Up for Humanitarian Assistance and Disaster Relief Operations in Myanmar",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2055263&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The Indian Navy's September 2024 humanitarian assistance preparations following Typhoon Yagi in Myanmar."
+    },
+    {
+      "title": "Maritime Heritage - Indian Navy",
+      "url": "https://jin2026.php-staging.com/en/page/maritime-heritage.html",
+      "type": "Indian Navy Recruitment Portal - Historical Reference",
+      "supports": "The historical development of the Indian Navy, its transition to the present designation in 1950 and the contribution of Vice Admiral R. D. Katari as the first Indian Chief of Naval Staff."
+    }
+  ]
+}

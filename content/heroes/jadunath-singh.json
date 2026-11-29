@@ -1,0 +1,65 @@
+{
+  "slug": "jadunath-singh",
+  "fullName": "Jadunath Singh",
+  "rank": "Naik",
+  "serviceId": "indian-army",
+  "unit": "1st Battalion, Rajput Regiment",
+  "state": "Uttar Pradesh",
+  "historicalPeriod": "1948",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOv30O36_GyMeLP5fj1ytE_RD3Ru1svgb9lBkh5ioI8Q&s=10",
+  "portraitImageAlt": "Portrait of Naik Jadunath Singh, Param Vir Chakra recipient of the Battle of Taindhar",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Naik Jadunath Singh held No. 2 Piquet at Taindhar on 6 February 1948 against repeated assaults. Outnumbered and wounded, he fought on alone after his men became casualties and prevented the post from being overrun.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Soldier of the Rajput Regiment",
+      "content": "Jadunath Singh served with the 1st Battalion of the Rajput Regiment during the 1947–48 Jammu and Kashmir operations. His stand at Taindhar near Nowshera became one of the early legendary actions of independent India’s army.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC awardee listing"
+        },
+        {
+          "title": "PIB – Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official Taindhar narrative"
+        }
+      ]
+    },
+    {
+      "id": "taindhar",
+      "heading": "Defence of Taindhar Piquet",
+      "content": "On 6 February 1948, at No. 2 Piquet on Taindhar, Naik Jadunath Singh commanded a small post that faced repeated enemy assaults. Though vastly outnumbered and wounded, he repelled successive attacks. When all his men became casualties, he fought on alone, launching a final charge before being killed in action, preventing the enemy from overrunning the piquet and safeguarding the defence of Nowshera. He was awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "PIB – Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official account of Taindhar defence"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Nayak Jadunath Singh as PVC awardee"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Rajput Regiment",
+    "1947-48",
+    "Taindhar",
+    "Nowshera"
+  ]
+}

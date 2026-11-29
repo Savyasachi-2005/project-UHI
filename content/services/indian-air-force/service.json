@@ -1,0 +1,155 @@
+{
+  "serviceId": "indian-air-force",
+  "title": "INDIAN AIR FORCE",
+  "subtitle": "Defenders of the skies. Guardians of the nation.",
+  "description": "The Indian Air Force (IAF), the aerial warfare branch of the Indian Armed Forces, safeguards India's airspace and protects the nation through air power. Established on 8 October 1932, it began with a small group of officers and a handful of aircraft before evolving into a modern, technologically advanced aerospace force. From the wars of 1947–48, 1965 and 1971 to the high-altitude air operations of the Kargil conflict in 1999, the IAF has played a significant role in India's defence history. Its responsibilities extend beyond combat to include air defence, strategic airlift, reconnaissance, search and rescue, disaster relief, humanitarian assistance and support to other armed forces. Its personnel serve as pilots, air warriors, engineers, technicians, medical professionals and specialists, working together to keep the skies secure. The IAF also operates the Garud Commando Force, its specialised special operations unit. Guided by the motto 'Nabhah Sparsham Deeptam' — 'Touch the Sky with Glory' — the Indian Air Force represents courage, discipline, technical excellence and an unwavering commitment to the nation. This archive honours the air warriors whose service, sacrifices and contributions have shaped India's aerial defence, including those whose stories remain less widely known.",
+  "coverImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDeFhkjGf_tB9iP2JLabEgVNZ6r7dnOqbh24GAjK1osP4N2s6HIyo3KM3p&s=10",
+  "coverImageAlt": "Indian Air Force fighter aircraft flying in formation against the sky, representing the service's commitment to protecting India's airspace",
+  "coverImageCredit": "",
+  "coverImageLicense": "",
+  "folderFiles": [
+    {
+      "name": "Combat Aviation & Air Defence",
+      "meta": "Fighter pilots, combat squadrons and air warriors who defend India's skies and carry out aerial operations.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_rFf4W79UsNUfcZiP9TG4JjSZKM6jR338cmoBGpJaCqnfa2R3yFVg6Lct&s=10",
+      "description": "This component represents front-line air combat and air defence capability of the Indian Air Force. It includes fighter squadrons, interceptor roles, mission planning teams and air warriors tasked with protecting Indian airspace and supporting joint military operations.",
+      "primaryFocus": "Air superiority, air defence, offensive counter-air and close air support",
+      "areasOfOperation": [
+        "Air defence sectors across India",
+        "High-altitude and contested operational theatres",
+        "Joint operations with Army and Navy"
+      ],
+      "officialWebsite": "https://indianairforce.nic.in/",
+      "established": "IAF established in 1932; combat arm evolved through post-independence modernization",
+      "headquarters": "Air Headquarters (Vayu Bhawan), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Nabhah Sparsham Deeptam (Touch the Sky with Glory)",
+      "keyResponsibilities": [
+        "Protect Indian airspace against aerial threats",
+        "Conduct precision air operations in support of national defence objectives",
+        "Provide close air support and interdiction in joint battle scenarios"
+      ],
+      "capabilities": [
+        "Fighter interception and quick-reaction alert missions",
+        "Day/night all-weather air operations",
+        "Integrated radar, surveillance and networked air command support"
+      ],
+      "notableOperationalContexts": [
+        "1947-48 operations",
+        "1965 and 1971 wars",
+        "Operation Safed Sagar (Kargil, 1999)"
+      ],
+      "officialSocialOrPublicInfo": "Operational updates are selectively released through official IAF and Ministry of Defence channels."
+    },
+    {
+      "name": "Transport, Helicopter & Humanitarian Operations",
+      "meta": "Air mobility, troop transportation, search and rescue, medical evacuation and disaster relief missions across challenging terrain.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUkRbO8BavDN_gZ15n3oWFKoQb3sOQS9RfxrvS8WKbyp8bnkv5IOYEclPA&s=10",
+      "description": "This component covers strategic and tactical airlift, helicopter support, casualty evacuation, disaster relief and humanitarian response. It is central to troop movement, logistics sustainment and civilian rescue missions during natural disasters and emergencies.",
+      "primaryFocus": "Strategic/tactical airlift, helicopter operations, HADR and SAR support",
+      "areasOfOperation": [
+        "All-India mobility routes",
+        "High-altitude forward airfields and landing zones",
+        "Disaster-hit civilian regions requiring aerial relief"
+      ],
+      "officialWebsite": "https://indianairforce.nic.in/",
+      "established": "Developed progressively with transport and rotary-wing expansion after independence",
+      "headquarters": "Air Headquarters (Vayu Bhawan), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Nabhah Sparsham Deeptam (Touch the Sky with Glory)",
+      "keyResponsibilities": [
+        "Troop and equipment airlift in peace and conflict",
+        "Medical evacuation and search-and-rescue missions",
+        "Humanitarian assistance and disaster relief operations"
+      ],
+      "capabilities": [
+        "Long-range strategic lift",
+        "Tactical insertion into difficult terrain",
+        "Rotary-wing support for rescue and logistics"
+      ],
+      "notableOperationalContexts": [
+        "Disaster relief and evacuation missions",
+        "High-altitude logistics support",
+        "Rapid response during national emergencies"
+      ],
+      "officialSocialOrPublicInfo": "Mission highlights are occasionally published via official press releases and defence briefings."
+    },
+    {
+      "name": "Garud Commandos & Air Force Personnel",
+      "meta": "The Garud Special Forces and the pilots, engineers, technicians, medical teams and ground personnel who keep the Air Force operational.",
+      "imagePath": "https://www.bharat-rakshak.com/army/wp-content/uploads/sites/2/2006/10/Garud-Patch.jpg",
+      "description": "This component highlights the Garud Commando Force and the wider human network of the IAF: pilots, engineers, technicians, logistics specialists, medical teams and support staff. Together they ensure force protection, mission continuity and operational readiness.",
+      "primaryFocus": "Special operations support, force protection, technical readiness and mission sustainment",
+      "areasOfOperation": [
+        "Air bases and strategic air assets",
+        "Special operations support zones",
+        "Joint-force and high-risk mission environments"
+      ],
+      "officialWebsite": "https://indianairforce.nic.in/",
+      "established": "Garud Commandos raised in 2003; personnel branches evolved continuously since 1932",
+      "headquarters": "Air Headquarters (Vayu Bhawan), New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Nabhah Sparsham Deeptam (Touch the Sky with Glory)",
+      "keyResponsibilities": [
+        "Force protection and security of critical air assets",
+        "Special operations support including combat search and rescue",
+        "Aircraft engineering, maintenance and technical mission support"
+      ],
+      "capabilities": [
+        "Specialized commando training for high-risk tasks",
+        "Integrated engineering and maintenance support",
+        "24x7 operational support by multidisciplinary personnel teams"
+      ],
+      "notableOperationalContexts": [
+        "Air base security and counter-threat readiness",
+        "Specialized support in conflict and contingency operations",
+        "Sustained peacetime readiness and wartime surge support"
+      ],
+      "officialSocialOrPublicInfo": "Publicly releasable details are provided selectively through official IAF and MoD communication channels."
+    }
+  ],
+  "sourceReferences": [
+    {
+      "title": "Indian Air Force - About the IAF",
+      "url": "https://careerairforce.gov.in/about-iaf",
+      "type": "Official Indian Air Force Source",
+      "supports": "The Indian Air Force motto, its meaning and the service's philosophy of applying aerospace power in national defence."
+    },
+    {
+      "title": "Indian Air Force - History of the Indian Air Force",
+      "url": "https://careerairforce.gov.in/indian-air-force-history",
+      "type": "Official Indian Air Force Source",
+      "supports": "The establishment of the IAF in 1932, its early development, historical conflicts, modernisation and major milestones."
+    },
+    {
+      "title": "The Story of the Indian Air Force: A Journey Through Time",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153257&lang=1&reg=3",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The IAF's establishment on 8 October 1932, its first operational flight on 1 April 1933 and its historical development."
+    },
+    {
+      "title": "Brief: Garuds (IAF Special Forces)",
+      "url": "https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=134524",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The formation of the Garud Special Forces in 2003, their responsibilities in force protection, search and rescue, counter-terrorism and disaster relief."
+    },
+    {
+      "title": "Air Force Day 2023 - Eastern Air Command",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1965562&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The IAF's seven-command organisational structure and the role and history of Eastern Air Command."
+    },
+    {
+      "title": "Indian Air Force 90 Glorious Years",
+      "url": "https://employmentnews.gov.in/newemp/MoreContentNew.aspx?k=70503&n=SpecialContent",
+      "type": "Government Publication - Employment News",
+      "supports": "The IAF's historical development, Operation Safed Sagar, induction of women fighter pilots and modernisation milestones."
+    },
+    {
+      "title": "The Indian Air Force - Armed Forces Today",
+      "url": "https://digital.nios.ac.in/content/375en/15.pdf",
+      "type": "National Institute of Open Schooling - Government Educational Resource",
+      "supports": "The IAF's role, responsibilities, historical background, motto and organisational structure."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "vikram-batra",
+  "fullName": "Vikram Batra",
+  "rank": "Captain",
+  "serviceId": "indian-army",
+  "unit": "13th Battalion, Jammu and Kashmir Rifles",
+  "state": "Himachal Pradesh",
+  "historicalPeriod": "1999",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://www.gallantryawards.gov.in/awardee/1065"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBJQvFno_rk63QAIZPIWPIqLEeW98DZ7cNRwnDBsA4aA&s=10",
+  "portraitImageAlt": "Portrait of Captain Vikram Batra, Param Vir Chakra recipient of the Kargil War",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Captain Vikram Batra became one of the defining figures of the 1999 Kargil War. Leading from the front at Point 5140 and Point 4875 with 13 Jammu and Kashmir Rifles, he made the supreme sacrifice and was awarded the Param Vir Chakra posthumously.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Commission and Deployment",
+      "content": "Vikram Batra was commissioned into the Indian Army in 1997 and served with 13 Jammu and Kashmir Rifles. In 1999 he was deployed to the Kargil sector during Operation Vijay, fighting in extreme high-altitude mountain warfare.",
+      "sources": [
+        {
+          "title": "Gallantry Award Entry – Captain Vikram Batra",
+          "url": "https://www.gallantryawards.gov.in/awardee/1065",
+          "publisher": "Ministry of Defence",
+          "notes": "Official awardee profile"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Captain Vikram Batra as PVC awardee"
+        }
+      ]
+    },
+    {
+      "id": "operation-vijay",
+      "heading": "Operation Vijay",
+      "content": "During the Kargil War, Captain Batra led assaults on key features including Point 5140 and later Point 4875. He led from the front under intense enemy fire and sustained fatal injuries while completing the mission. For conspicuous gallantry, he was awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "Gallantry Award Entry – Captain Vikram Batra",
+          "url": "https://www.gallantryawards.gov.in/awardee/1065",
+          "publisher": "Ministry of Defence",
+          "notes": "Official citation and profile"
+        },
+        {
+          "title": "National War Memorial – Param Yoddhas",
+          "url": "https://nationalwarmemorial.gov.in/param-yoddhas",
+          "publisher": "National War Memorial",
+          "notes": "Memorial recognition of PVC recipients"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Kargil",
+    "Operation Vijay",
+    "JAK Rifles",
+    "1999"
+  ]
+}

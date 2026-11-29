@@ -1,0 +1,65 @@
+{
+  "slug": "ab-tarapore",
+  "fullName": "Ardeshir Burzorji Tarapore",
+  "rank": "Lieutenant Colonel",
+  "serviceId": "indian-army",
+  "unit": "Poona Horse (17 Horse)",
+  "state": "Maharashtra",
+  "historicalPeriod": "1965",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-GB8GwCXX1MTH9TYgAPPrFmOBAVHR6URotre3sPWSoQ&s=10",
+  "portraitImageAlt": "Portrait of Lieutenant Colonel A. B. Tarapore, Param Vir Chakra recipient of the Poona Horse",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Lieutenant Colonel A. B. Tarapore commanded Poona Horse during the 1965 war. Leading armoured operations in the Sialkot sector, he displayed exceptional leadership under fire and was awarded the Param Vir Chakra posthumously.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Armoured Command",
+      "content": "Ardeshir Burzorji Tarapore served with Poona Horse (17 Horse), one of the Indian Army’s distinguished armoured regiments. In 1965 he commanded the regiment during intense tank battles on the western front.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC awardee listing"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Lt Col A. B. Tarapore as PVC awardee"
+        }
+      ]
+    },
+    {
+      "id": "sialkot-sector",
+      "heading": "1965 Armoured Operations",
+      "content": "During the 1965 Indo-Pakistan War, Lieutenant Colonel Tarapore led Poona Horse in the Sialkot sector, including actions associated with the battles around Phillora and Chawinda. He continued to lead from the front under heavy enemy fire and was killed in action. For conspicuous gallantry and leadership, he was awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "National War Memorial – Param Yoddhas",
+          "url": "https://nationalwarmemorial.gov.in/param-yoddhas",
+          "publisher": "National War Memorial",
+          "notes": "Memorial recognition of PVC recipients"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Official PVC awardee confirmation"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Poona Horse",
+    "1965",
+    "Armoured Corps",
+    "Sialkot"
+  ]
+}

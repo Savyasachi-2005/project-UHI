@@ -1,0 +1,171 @@
+{
+  "serviceId": "indian-coast-guard",
+  "title": "INDIAN COAST GUARD",
+  "subtitle": "Protectors of our maritime frontiers. Saviours at sea.",
+  "description": "The Indian Coast Guard (ICG), also known as Bharatiya Tatrakshak, is an Armed Force of the Union entrusted with safeguarding India's maritime interests, protecting its maritime zones and ensuring safety and security at sea. Established on 1 February 1977 and formally inaugurated on 19 August 1978, the service was created to address maritime challenges including smuggling, illegal activities at sea and the protection of India's marine resources. Its responsibilities extend across India's coastline, territorial waters and Exclusive Economic Zone. The Indian Coast Guard conducts maritime surveillance, enforces maritime laws, prevents smuggling and narcotics trafficking, protects offshore oil and energy installations, and safeguards the interests of fishing communities. One of its most vital responsibilities is search and rescue: Coast Guard personnel respond to distress calls, assist fishermen and mariners, and conduct emergency rescue operations in difficult sea conditions. The service also works to prevent and control marine pollution, protect marine ecosystems and support humanitarian assistance during maritime emergencies. Operating ships, patrol vessels, aircraft and helicopters, its personnel include maritime law enforcement specialists, pilots, engineers, divers, medical professionals and rescue teams. The Coast Guard also supports the Indian Navy during wartime as prescribed by its statutory responsibilities. Guided by the motto 'Vayam Rakshamah' — 'We Protect' — the Indian Coast Guard represents vigilance, courage, professionalism and service to the nation. This archive honours the personnel who protect India's maritime frontiers and the countless individuals whose lives have been saved through their service, including those who have made the ultimate sacrifice at sea.",
+  "coverImagePath": "https://indiancoastguard.gov.in/sites/default/files/RDG%20CONTINGENT%20JAN%202016_0.jpg",
+  "coverImageAlt": "Indian Coast Guard offshore patrol vessel conducting maritime patrol operations in Indian waters",
+  "coverImageCredit": "",
+  "coverImageLicense": "",
+  "folderFiles": [
+    {
+      "name": "Maritime Security & Law Enforcement",
+      "meta": "Coast Guard personnel protecting India's maritime boundaries, conducting surveillance, preventing smuggling and narcotics trafficking, enforcing maritime laws and safeguarding offshore installations.",
+      "imagePath": "https://www.samdesindia.in/blog/wp-content/uploads/2021/03/indian-coast-guard.jpg",
+      "description": "This component covers the Indian Coast Guard's core maritime security and law-enforcement role. Personnel conduct surveillance across India's coastline, territorial waters and Exclusive Economic Zone; deter illegal activities at sea; enforce maritime laws; and protect offshore oil and energy installations. Ships, aircraft and coastal units work together to keep India's maritime frontiers secure in peacetime and support national security needs when required.",
+      "primaryFocus": "Maritime border security, anti-smuggling, narcotics interdiction and offshore asset protection",
+      "areasOfOperation": [
+        "India's coastline and territorial waters",
+        "Exclusive Economic Zone (EEZ)",
+        "Offshore oil and energy installation zones",
+        "Western, Eastern, North Western, North Eastern and Andaman & Nicobar Coast Guard regions"
+      ],
+      "officialWebsite": "https://indiancoastguard.gov.in/",
+      "established": "1 February 1977 (interim); formally inaugurated 19 August 1978 under the Coast Guard Act, 1978",
+      "headquarters": "Coast Guard Headquarters, New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Vayam Rakshamah (We Protect)",
+      "keyResponsibilities": [
+        "Maritime surveillance and coastal security",
+        "Prevention of smuggling and narcotics trafficking at sea",
+        "Enforcement of maritime laws and protection of offshore installations",
+        "Safeguarding fishing communities and maritime economic interests"
+      ],
+      "capabilities": [
+        "Surface patrol by ships and offshore patrol vessels",
+        "Aerial maritime surveillance by aircraft and helicopters",
+        "Coordinated regional command operations across India's maritime zones"
+      ],
+      "notableOperationalContexts": [
+        "Anti-smuggling and anti-narcotics operations at sea",
+        "Protection of offshore energy infrastructure",
+        "Coastal security and EEZ surveillance missions"
+      ],
+      "officialSocialOrPublicInfo": "Public updates are issued through official Indian Coast Guard and Ministry of Defence channels."
+    },
+    {
+      "name": "Search, Rescue & Humanitarian Operations",
+      "meta": "The crews, pilots and rescue teams who save fishermen and mariners in distress, respond to maritime emergencies, conduct evacuations and provide assistance during disasters at sea.",
+      "imagePath": "https://dt.andamannicobar.gov.in/newsimages/180319089.jpg",
+      "description": "Search and rescue is one of the Indian Coast Guard's most critical humanitarian missions. Crews, pilots, divers and medical teams respond to distress calls from fishermen and mariners, conduct emergency evacuations, and provide assistance during maritime accidents and disasters. Operating in difficult sea conditions, these teams embody the service motto 'We Protect' by saving lives and supporting communities dependent on the sea.",
+      "primaryFocus": "Search and rescue (SAR), medical evacuation and maritime humanitarian assistance",
+      "areasOfOperation": [
+        "Coastal and deep-sea distress areas across Indian maritime zones",
+        "Fishing grounds and merchant shipping lanes",
+        "Disaster-hit coastal and island regions requiring maritime relief"
+      ],
+      "officialWebsite": "https://indiancoastguard.gov.in/",
+      "established": "SAR and humanitarian roles formalised with the Coast Guard Act, 1978 charter of duties",
+      "headquarters": "Coast Guard Headquarters, New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Vayam Rakshamah (We Protect)",
+      "keyResponsibilities": [
+        "Respond to maritime distress calls and search-and-rescue missions",
+        "Assist fishermen and mariners in emergency situations",
+        "Conduct medical evacuations and humanitarian support at sea",
+        "Provide disaster relief and emergency assistance in maritime emergencies"
+      ],
+      "capabilities": [
+        "Ship- and aircraft-borne search and rescue",
+        "Helicopter rescue and medical evacuation",
+        "Rapid response teams for maritime emergencies"
+      ],
+      "notableOperationalContexts": [
+        "Fishermen and mariner rescue operations",
+        "Maritime accident and distress response",
+        "Coastal disaster and humanitarian assistance missions"
+      ],
+      "officialSocialOrPublicInfo": "Rescue and humanitarian mission highlights are selectively published via official ICG and MoD press releases."
+    },
+    {
+      "name": "Marine Environment & Coastal Protection",
+      "meta": "Personnel working to prevent marine pollution, respond to oil spills, protect marine ecosystems, safeguard fishing communities and preserve India's maritime resources.",
+      "imagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzRbp6H6mmQ90ALCjX_fo0GDYoUN6xx4udTUAi4rX7Rg&s",
+      "description": "This component reflects the Indian Coast Guard's statutory responsibility to preserve the marine environment and protect coastal communities. Personnel work to prevent and control marine pollution, respond to oil spills, protect marine ecosystems and support the livelihoods of fishing communities. Through surveillance, response operations and coordination with other agencies, they help safeguard India's maritime resources for future generations.",
+      "primaryFocus": "Marine pollution control, oil-spill response, ecosystem protection and coastal community support",
+      "areasOfOperation": [
+        "Coastal waters and near-shore marine ecosystems",
+        "Oil and chemical spill risk zones near ports and offshore facilities",
+        "Fishing community and coastal livelihood areas"
+      ],
+      "officialWebsite": "https://indiancoastguard.gov.in/",
+      "established": "Marine environmental protection duties mandated under the Coast Guard Act, 1978",
+      "headquarters": "Coast Guard Headquarters, New Delhi",
+      "parentMinistry": "Ministry of Defence",
+      "motto": "Vayam Rakshamah (We Protect)",
+      "keyResponsibilities": [
+        "Prevent and control marine pollution",
+        "Respond to oil spills and maritime environmental emergencies",
+        "Protect marine ecosystems and maritime resources",
+        "Support fishing communities and coastal safety interests"
+      ],
+      "capabilities": [
+        "Oil-spill detection and response coordination",
+        "Marine pollution surveillance and containment support",
+        "Coastal protection and environmental emergency readiness"
+      ],
+      "notableOperationalContexts": [
+        "Oil-spill and marine pollution response operations",
+        "Protection of marine ecosystems and coastal resources",
+        "Support to fishing communities during maritime hazards"
+      ],
+      "officialSocialOrPublicInfo": "Environmental and coastal protection updates are shared through official Indian Coast Guard public channels when releasable."
+    }
+  ],
+  "sourceReferences": [
+    {
+      "title": "History of the Indian Coast Guard",
+      "url": "https://indiancoastguard.gov.in/history",
+      "type": "Official Indian Coast Guard Source - Ministry of Defence",
+      "supports": "The establishment of the interim Indian Coast Guard on 1 February 1977, its formal inauguration on 19 August 1978, its origins and early development."
+    },
+    {
+      "title": "Indian Coast Guard - About Us",
+      "url": "https://indiancoastguard.gov.in/about-us",
+      "type": "Official Indian Coast Guard Source - Ministry of Defence",
+      "supports": "The Coast Guard's institutional identity, status as an Armed Force of the Union, maritime security responsibilities, coastal protection and humanitarian role."
+    },
+    {
+      "title": "Mission and Motto",
+      "url": "https://www.indiancoastguard.gov.in/mission-and-motto",
+      "type": "Official Indian Coast Guard Source - Ministry of Defence",
+      "supports": "The Coast Guard's mission to protect ocean resources, assist mariners in distress, enforce maritime laws and preserve the marine environment. Confirms the motto Vayam Rakshamah, meaning We Protect."
+    },
+    {
+      "title": "Coast Guard Act, 1978 - Charter of Duties",
+      "url": "https://www.indiancoastguard.gov.in/WriteReadData/userfiles/file/CGWWA_Ready_Reckoner_Handbook_English.pdf",
+      "type": "Official Indian Coast Guard Publication",
+      "supports": "Statutory duties relating to offshore installations, fishing communities, marine environmental protection, anti-smuggling operations, maritime law enforcement and safety of life and property at sea."
+    },
+    {
+      "title": "Indian Coast Guard - Commands and Regions",
+      "url": "https://indiancoastguard.gov.in/cg-commands-and-regions",
+      "type": "Official Indian Coast Guard Source - Ministry of Defence",
+      "supports": "The Coast Guard Headquarters and its regional command structure, including Western, Eastern, North Western, North Eastern and Andaman and Nicobar regions."
+    },
+    {
+      "title": "Indian Coast Guard - Overview",
+      "url": "https://indiancoastguard.gov.in/overview",
+      "type": "Official Indian Coast Guard Source - Ministry of Defence",
+      "supports": "The service's ships, aircraft, personnel training, operational responsibilities and professional specialisations."
+    },
+    {
+      "title": "Indian Coast Guard - Medals and Gallantry Awards",
+      "url": "https://indiancoastguard.gov.in/medals",
+      "type": "Official Indian Coast Guard Source - Ministry of Defence",
+      "supports": "The Tatrakshak Medal, including gallantry, distinguished service and meritorious service recognitions awarded to Coast Guard personnel."
+    },
+    {
+      "title": "Raksha Mantri Confers 32 Gallantry, Distinguished Service and Meritorious Service Medals to ICG Personnel",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2106053&lang=2&reg=48",
+      "type": "Ministry of Defence - Press Information Bureau",
+      "supports": "The 18th Indian Coast Guard Investiture Ceremony held on 25 February 2025 and recognition of personnel for acts of valour, distinguished service and meritorious service."
+    },
+    {
+      "title": "Indian Coast Guard to Commemorate 50th Raising Day",
+      "url": "https://indiancoastguard.gov.in/sites/default/files/PRESS%20BRIEF%20REGARDING%20INDIAN%20COAST%20GUARD%20TO%20COMMEMORATE%2050TH%20RAISING%20DAY.pdf",
+      "type": "Official Indian Coast Guard Press Release",
+      "supports": "The Coast Guard's 50th Raising Day in 2026, its development since 1977 and its responsibilities in maritime law enforcement, coastal security, search and rescue, environmental protection and humanitarian assistance."
+    }
+  ]
+}

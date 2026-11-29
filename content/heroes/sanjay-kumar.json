@@ -1,0 +1,65 @@
+{
+  "slug": "sanjay-kumar",
+  "fullName": "Sanjay Kumar",
+  "rank": "Subedar Major (then Rifleman)",
+  "serviceId": "indian-army",
+  "unit": "13th Battalion, Jammu and Kashmir Rifles",
+  "state": "Himachal Pradesh",
+  "historicalPeriod": "1999",
+  "award": {
+    "name": "Param Vir Chakra",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeBmfCSyv9OIXOAL9ncMTI7WKwEL4IRYHjmNOm85CiNw&s=10",
+  "portraitImageAlt": "Portrait of Subedar Major (then Rifleman) Sanjay Kumar, Param Vir Chakra recipient of the Kargil War",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Then Rifleman Sanjay Kumar of 13 Jammu and Kashmir Rifles displayed exceptional gallantry during the capture of Area Flat Top in the Kargil War. He survived grievous wounds and was awarded the Param Vir Chakra.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Rifleman of JAK Rifles",
+      "content": "Sanjay Kumar served with 13 Jammu and Kashmir Rifles during Operation Vijay in 1999. His actions in the high-altitude battles of Kargil later brought him national recognition as a Param Vir Chakra recipient.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC profile listing"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Lists Subedar Major (then Rifleman) Sanjay Kumar among PVC awardees"
+        }
+      ]
+    },
+    {
+      "id": "flat-top",
+      "heading": "Capture of Area Flat Top",
+      "content": "During the Kargil War, Rifleman Sanjay Kumar charged enemy positions at Area Flat Top under intense fire. Despite being seriously wounded, he continued the assault, cleared bunkers and enabled his company to capture the objective. He was awarded the Param Vir Chakra for conspicuous gallantry.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official citation reference"
+        },
+        {
+          "title": "National War Memorial – Param Yoddhas",
+          "url": "https://nationalwarmemorial.gov.in/param-yoddhas",
+          "publisher": "National War Memorial",
+          "notes": "Memorial recognition of PVC recipients"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Kargil",
+    "JAK Rifles",
+    "Flat Top",
+    "1999"
+  ]
+}

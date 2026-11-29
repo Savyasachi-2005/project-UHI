@@ -1,0 +1,65 @@
+{
+  "slug": "somnath-sharma",
+  "fullName": "Somnath Sharma",
+  "rank": "Major",
+  "serviceId": "indian-army",
+  "unit": "4th Battalion, Kumaon Regiment",
+  "state": "Himachal Pradesh",
+  "historicalPeriod": "1947",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://www.gallantryawards.gov.in/assets/images/books/books/1.MajorSomnathSharma-2021-03-26.pdf"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqk2d0W6e4EqdNXnqcrxRV6JimdPvynbiDSf79o2aKrQ&s=10",
+  "portraitImageAlt": "Portrait of Major Somnath Sharma, first Param Vir Chakra recipient of independent India",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Major Somnath Sharma was the first recipient of the Param Vir Chakra. On 3 November 1947 at Badgam, he led D Company of 4 Kumaon against a much larger attacking force, delaying the enemy long enough to protect Srinagar and its airfield.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Early Life and Commission",
+      "content": "Somnath Sharma was born on 31 January 1923 at Dadh in Kangra, Himachal Pradesh. He was commissioned into the Kumaon Regiment on 22 February 1942 and saw service in the Arakan during the Second World War before the operations in Jammu and Kashmir.",
+      "sources": [
+        {
+          "title": "Parakram Gatha – Major Somnath Sharma",
+          "url": "https://www.gallantryawards.gov.in/assets/images/books/books/1.MajorSomnathSharma-2021-03-26.pdf",
+          "publisher": "Ministry of Defence",
+          "notes": "Birth, commission date and early service record"
+        },
+        {
+          "title": "Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official narrative of Badgam leadership and sacrifice"
+        }
+      ]
+    },
+    {
+      "id": "battle-of-badgam",
+      "heading": "Battle of Badgam",
+      "content": "On 3 November 1947, D Company under Major Sharma faced a large enemy force attacking near Badgam. Despite an injured arm in plaster, he directed his men under heavy fire, laid out panels to guide Indian aircraft onto targets, and continued to distribute ammunition and encourage his troops. His company delayed the advance for crucial hours, safeguarding Srinagar town and the airfield. Major Sharma was killed in action and awarded the Param Vir Chakra posthumously — the first such award of independent India.",
+      "sources": [
+        {
+          "title": "Parakram Gatha – Major Somnath Sharma",
+          "url": "https://www.gallantryawards.gov.in/assets/images/books/books/1.MajorSomnathSharma-2021-03-26.pdf",
+          "publisher": "Ministry of Defence",
+          "notes": "Official account of Badgam action and PVC award"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Somnath Sharma among 21 PVC awardees"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Kumaon Regiment",
+    "Badgam",
+    "1947-48",
+    "Kashmir"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "r-parameswaran",
+  "fullName": "Ramaswamy Parameswaran",
+  "rank": "Major",
+  "serviceId": "indian-army",
+  "unit": "8th Battalion, Mahar Regiment",
+  "state": "Tamil Nadu",
+  "historicalPeriod": "1987",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRB3aL1rVzyAo-Tqd4C7luuAQtjSQbIxr3cCGPcIVj61Q&s=10",
+  "portraitImageAlt": "Portrait of Major Ramaswamy Parameswaran, Param Vir Chakra recipient of IPKF operations",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Major Ramaswamy Parameswaran was awarded the Param Vir Chakra for his leadership during an ambush in Sri Lanka on 25 November 1987 while serving with the Indian Peace Keeping Force. Shot in the chest, he continued to fight and direct his men until his last breath.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Service with the Mahar Regiment",
+      "content": "Ramaswamy Parameswaran served with the 8th Battalion of the Mahar Regiment. In 1987 he was deployed with the Indian Peace Keeping Force in Sri Lanka.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC awardee listing"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Major Ramaswamy Parameswaran as PVC awardee"
+        }
+      ]
+    },
+    {
+      "id": "ipkf-ambush",
+      "heading": "IPKF Ambush Action",
+      "content": "On 25 November 1987, Major Parameswaran was returning from a search operation in Sri Lanka when his unit was ambushed at night. He manoeuvred his troops to outflank the attackers and led a counter-assault. Shot in the chest during close combat, he fought on, continued issuing orders, and inspired his men until his last breath, helping repel the ambush. He was awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "PIB – Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official IPKF ambush narrative"
+        },
+        {
+          "title": "National War Memorial – Param Yoddhas",
+          "url": "https://nationalwarmemorial.gov.in/param-yoddhas",
+          "publisher": "National War Memorial",
+          "notes": "Memorial recognition of PVC recipients"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Mahar Regiment",
+    "IPKF",
+    "1987",
+    "Sri Lanka"
+  ]
+}

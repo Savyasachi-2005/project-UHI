@@ -1,0 +1,65 @@
+{
+  "slug": "h-moolgavkar",
+  "fullName": "Hrushikesh Moolgavkar",
+  "rank": "Air Chief Marshal",
+  "serviceId": "indian-air-force",
+  "unit": "Chief of the Air Staff",
+  "state": "Maharashtra",
+  "historicalPeriod": "1948 / 1976-1978",
+  "award": {
+    "name": "Maha Vir Chakra; Param Vishisht Seva Medal",
+    "citationUrl": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=118155"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmSZ0uzyw9ev4sVyqjSuksH6oagSPodcI07UyXz60Ilw&s=10",
+  "portraitImageAlt": "Portrait of Air Chief Marshal Hrushikesh Moolgavkar, former Chief of the Air Staff and Maha Vir Chakra recipient",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Air Chief Marshal Hrushikesh Moolgavkar was awarded the Maha Vir Chakra for gallantry and leadership in the 1947–48 Kashmir operations, including Zoji La, and later served as the ninth Chief of the Air Staff from 1976 to 1978.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Early Career and World War II",
+      "content": "Hrushikesh Moolgavkar was commissioned into the Royal Indian Air Force on 30 November 1940. He served in Burma during the Second World War and later commanded operational units in the years around Independence.",
+      "sources": [
+        {
+          "title": "PIB Obituary – Air Chief Marshal H. Moolgavkar",
+          "url": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=118155",
+          "publisher": "Press Information Bureau",
+          "notes": "Commission date, WWII service and career overview"
+        },
+        {
+          "title": "IAF History",
+          "url": "https://careerairforce.gov.in/indian-air-force-history",
+          "publisher": "Indian Air Force",
+          "notes": "Supports broader IAF historical context"
+        }
+      ]
+    },
+    {
+      "id": "mvc-and-cas",
+      "heading": "Maha Vir Chakra and Chief of the Air Staff",
+      "content": "For exceptional gallantry and leadership during the Kashmir operations of 1948, including the Battle of Zoji La, Moolgavkar was awarded the Maha Vir Chakra. He later rose to become Chief of the Air Staff on 1 February 1976, focusing strongly on flight safety reforms across the IAF before retiring in 1978. He passed away on 9 April 2015.",
+      "sources": [
+        {
+          "title": "PIB Obituary – Air Chief Marshal H. Moolgavkar",
+          "url": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=118155",
+          "publisher": "Press Information Bureau",
+          "notes": "MVC for Zoji La/Kashmir 1948, CAS tenure 1976–78, flight safety legacy"
+        },
+        {
+          "title": "The Story of the Indian Air Force – PIB",
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=153257&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Broader IAF historical context"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Maha Vir Chakra",
+    "Indian Air Force",
+    "Chief of Air Staff",
+    "Zoji La",
+    "Flight Safety"
+  ]
+}

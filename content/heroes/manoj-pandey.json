@@ -1,0 +1,65 @@
+{
+  "slug": "manoj-pandey",
+  "fullName": "Manoj Kumar Pandey",
+  "rank": "Lieutenant",
+  "serviceId": "indian-army",
+  "unit": "1/11 Gorkha Rifles",
+  "state": "Uttar Pradesh",
+  "historicalPeriod": "1999",
+  "award": {
+    "name": "Param Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1qXchFjptmdDbyvXDITbwEC9L6Vhz41ru8CpDzRPTXQ&s=10",
+  "portraitImageAlt": "Portrait of Lieutenant Manoj Kumar Pandey, Param Vir Chakra recipient of the Kargil War",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Lieutenant Manoj Kumar Pandey of 1/11 Gorkha Rifles led assaults on enemy positions in the Khalubar area during the 1999 Kargil War. He was awarded the Param Vir Chakra posthumously for exceptional courage under fire.",
+  "storySections": [
+    {
+      "id": "early-life",
+      "heading": "Young Officer of the Gorkha Rifles",
+      "content": "Manoj Kumar Pandey served with 1/11 Gorkha Rifles. During Operation Vijay in 1999 he led men into high-altitude assaults in the Batalik–Khalubar sector under intense enemy fire.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC awardee listing"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Confirms Lt Manoj Kumar Pandey as PVC awardee"
+        }
+      ]
+    },
+    {
+      "id": "khalubar",
+      "heading": "Assault at Khalubar",
+      "content": "In July 1999, Lieutenant Pandey led attacks on fortified enemy positions in the Khalubar area. Despite being wounded, he continued to lead the assault and clear bunkers critical to the advance. He was killed in action and awarded the Param Vir Chakra posthumously.",
+      "sources": [
+        {
+          "title": "National War Memorial – Param Yoddhas",
+          "url": "https://nationalwarmemorial.gov.in/param-yoddhas",
+          "publisher": "National War Memorial",
+          "notes": "Memorial recognition of PVC recipients"
+        },
+        {
+          "title": "PIB – Param Vir Chakra Islands Naming",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
+          "publisher": "Press Information Bureau",
+          "notes": "Official PVC awardee confirmation"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Param Vir Chakra",
+    "Kargil",
+    "Gorkha Rifles",
+    "Khalubar",
+    "1999"
+  ]
+}
