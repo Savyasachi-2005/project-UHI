@@ -1,7 +1,7 @@
 // Rounded Top Footer from Hirael <https://hirael.com/blocks/footer/footer-02>
 // MIT · Mohammad Shehadeh · https://github.com/MohammadShehadeh/hirael
 
-import { Shield } from 'lucide-react'
+import { ArrowRight, Shield } from 'lucide-react'
 import * as React from 'react'
 import { Link } from 'react-router-dom'
 import { cn } from '@/lib/utils'
@@ -73,9 +73,7 @@ function FooterItem({ link }: { link: FooterLink }) {
             Coming soon
           </span>
         </span>
-        <span className="text-[11px] text-muted-foreground/45">
-          {link.note ?? 'We will work on this'}
-        </span>
+        <span className="text-[11px] text-muted-foreground/45">{link.note ?? 'We will work on this'}</span>
       </span>
     )
   }
@@ -150,6 +148,16 @@ const Footer02 = () => {
                     </li>
                   ))}
                 </ul>
+
+                {col.title === 'Contribute' ? (
+                  <Link
+                    to="/submit"
+                    className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary/70 bg-primary/15 px-4 py-2 font-mono text-[11px] tracking-[0.16em] text-primary transition-colors hover:bg-primary/25 hover:text-warmIvory"
+                  >
+                    SUBMIT A STORY
+                    <ArrowRight className="size-3.5" aria-hidden />
+                  </Link>
+                ) : null}
               </div>
             ))}
           </nav>
@@ -171,8 +179,12 @@ const Footer02 = () => {
             <Link to="/about" className="text-xs text-muted-foreground transition-colors hover:text-foreground">
               About
             </Link>
-            <Link to="/submit" className="text-xs text-muted-foreground transition-colors hover:text-foreground">
-              Contribute
+            <Link
+              to="/submit"
+              className="inline-flex items-center gap-1.5 rounded-full border border-primary/60 bg-primary/10 px-3 py-1 text-xs font-medium text-primary transition-colors hover:bg-primary/20 hover:text-warmIvory"
+            >
+              Submit
+              <ArrowRight className="size-3" aria-hidden />
             </Link>
             <a
               href="https://github.com/Savyasachi-2005/project-UHI"

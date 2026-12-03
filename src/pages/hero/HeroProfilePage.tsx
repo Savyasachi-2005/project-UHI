@@ -82,7 +82,7 @@ export default function HeroProfilePage() {
                   <img
                     src={hero.featuredMedia.src}
                     alt={hero.featuredMedia.alt}
-                    className="absolute inset-0 h-full w-full object-cover"
+                    className="absolute inset-0 h-full w-full object-contain object-center p-3"
                     referrerPolicy="no-referrer"
                   />
                 ) : (

@@ -111,9 +111,8 @@ Open the URL shown in the terminal (usually `http://localhost:5173`).
 
 ```bash
 npm run build
-```
+npm run preview
 
----
 
 ## Our promise
 

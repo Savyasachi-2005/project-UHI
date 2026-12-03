@@ -1,4 +1,4 @@
-import { Home, Users, Shield, Clock, Info } from 'lucide-react'
+import { Home, Users, Shield, Clock, Info, PenLine } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { NavBar } from '@/components/ui/tubelight-navbar'
 
@@ -8,6 +8,7 @@ const navItems = [
   { name: 'Forces', url: '/forces', icon: Shield },
   { name: 'Timeline', url: '/timeline', icon: Clock },
   { name: 'About', url: '/about', icon: Info },
+  { name: 'Submit', url: '/submit', icon: PenLine, highlight: true },
 ]
 
 export default function SiteHeader() {

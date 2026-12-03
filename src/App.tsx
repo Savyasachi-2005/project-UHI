@@ -1,5 +1,6 @@
 import { Route, Routes } from 'react-router-dom'
 import AppShell from './components/app/AppShell'
+import ScrollToTop from './components/app/ScrollToTop'
 import HomePage from './pages/home/HomePage'
 import ExplorePage from './pages/archive/ArchiveSearchPage'
 import ForcesPage from './pages/forces/ForcesPage'
@@ -12,6 +13,7 @@ import NotFoundPage from './pages/NotFound'
 export default function App() {
   return (
     <AppShell>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/explore" element={<ExplorePage />} />

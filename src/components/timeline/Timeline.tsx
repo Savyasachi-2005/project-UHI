@@ -320,12 +320,12 @@ export default function Timeline({
                               to={`/hero/${hero.slug}`}
                               className="group flex items-center gap-3 rounded border border-antiqueGold/25 bg-surfaceElevated/45 p-3 transition hover:border-antiqueGold/60"
                             >
-                              <div className="h-14 w-12 shrink-0 overflow-hidden rounded border border-antiqueGold/20 bg-bgPrimary/70">
+                              <div className="flex h-14 w-12 shrink-0 items-center justify-center overflow-hidden rounded border border-antiqueGold/20 bg-bgPrimary/70">
                                 {hero.featuredMedia.src ? (
                                   <img
                                     src={hero.featuredMedia.src}
                                     alt={hero.featuredMedia.alt}
-                                    className="h-full w-full object-cover"
+                                    className="h-full w-full object-contain object-center p-0.5"
                                     loading="lazy"
                                     referrerPolicy="no-referrer"
                                   />

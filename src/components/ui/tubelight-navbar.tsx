@@ -8,6 +8,8 @@ export interface NavItem {
   name: string
   url: string
   icon: LucideIcon
+  /** Visually emphasize this item (e.g. Submit / CTA). */
+  highlight?: boolean
 }
 
 interface NavBarProps {
@@ -51,10 +53,11 @@ export function NavBar({ items, className }: NavBarProps) {
       )}
       data-mobile={isMobile ? 'true' : 'false'}
     >
-      <div className="pointer-events-auto flex items-center gap-3 rounded-full border border-border bg-background/5 px-1 py-1 shadow-lg backdrop-blur-lg">
+      <div className="pointer-events-auto flex items-center gap-2 rounded-full border border-border bg-background/5 px-1 py-1 shadow-lg backdrop-blur-lg sm:gap-3">
         {items.map((item) => {
           const Icon = item.icon
           const isActive = activeTab === item.name
+          const isHighlight = Boolean(item.highlight)
 
           return (
             <Link
@@ -62,16 +65,21 @@ export function NavBar({ items, className }: NavBarProps) {
               to={item.url}
               onClick={() => setActiveTab(item.name)}
               className={cn(
-                'relative cursor-pointer rounded-full px-6 py-2 text-sm font-semibold transition-colors',
-                'text-foreground/80 hover:text-primary',
-                isActive && 'bg-muted text-primary',
+                'relative cursor-pointer rounded-full px-4 py-2 text-sm font-semibold transition-colors sm:px-6',
+                isHighlight
+                  ? cn(
+                      'border border-primary/70 bg-primary/15 text-primary shadow-[0_0_0_1px_rgba(198,164,106,0.25)]',
+                      'hover:bg-primary/25 hover:text-warmIvory',
+                      isActive && 'bg-primary/30 text-warmIvory',
+                    )
+                  : cn('text-foreground/80 hover:text-primary', isActive && 'bg-muted text-primary'),
               )}
             >
               <span className="hidden md:inline">{item.name}</span>
               <span className="md:hidden">
-                <Icon size={18} strokeWidth={2.5} aria-hidden />
+                <Icon size={18} strokeWidth={isHighlight ? 2.75 : 2.5} aria-hidden />
               </span>
-              {isActive ? (
+              {isActive && !isHighlight ? (
                 <motion.div
                   layoutId="lamp"
                   className="absolute inset-0 -z-10 w-full rounded-full bg-primary/5"
@@ -86,6 +94,22 @@ export function NavBar({ items, className }: NavBarProps) {
                     <div className="absolute -left-2 -top-2 h-6 w-12 rounded-full bg-primary/20 blur-md" />
                     <div className="absolute -top-1 h-6 w-8 rounded-full bg-primary/20 blur-md" />
                     <div className="absolute left-2 top-0 h-4 w-4 rounded-full bg-primary/20 blur-sm" />
+                  </div>
+                </motion.div>
+              ) : null}
+              {isActive && isHighlight ? (
+                <motion.div
+                  layoutId="lamp"
+                  className="absolute inset-0 -z-10 w-full rounded-full bg-primary/10"
+                  initial={false}
+                  transition={{
+                    type: 'spring',
+                    stiffness: 300,
+                    damping: 30,
+                  }}
+                >
+                  <div className="absolute -top-2 left-1/2 h-1 w-8 -translate-x-1/2 rounded-t-full bg-primary">
+                    <div className="absolute -left-2 -top-2 h-6 w-12 rounded-full bg-primary/25 blur-md" />
                   </div>
                 </motion.div>
               ) : null}
