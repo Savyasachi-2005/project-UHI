@@ -38,7 +38,7 @@
     {
       "id": "battle-of-badgam",
       "heading": "Battle of Badgam",
-      "content": "On 3 November 1947, D Company under Major Sharma faced a large enemy force attacking near Badgam. Despite an injured arm in plaster, he directed his men under heavy fire, laid out panels to guide Indian aircraft onto targets, and continued to distribute ammunition and encourage his troops. His company delayed the advance for crucial hours, safeguarding Srinagar town and the airfield. Major Sharma was killed in action and awarded the Param Vir Chakra posthumously — the first such award of independent India.",
+      "content": "On 3 November 1947, D Company under Major Somnath Sharma was encircled near Badgam by an estimated 500–700 raiders attacking from three sides with heavy mortar and automatic fire. Despite his left arm being in a plaster cast from an earlier injury, Major Sharma ran between posts in open view to distribute ammunition, filled magazines for his men, and laid cloth strips on the ground to guide supporting Indian fighter aircraft onto enemy targets.",
       "sources": [
         {
           "title": "Parakram Gatha – Major Somnath Sharma",
@@ -51,6 +51,25 @@
           "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1892695",
           "publisher": "Press Information Bureau",
           "notes": "Confirms Somnath Sharma among 21 PVC awardees"
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-tribute",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "Major Sharma's company held Badgam for over six decisive hours, delaying the advance long enough for reinforcements to land and safeguard Srinagar airfield. Moments after sending a calm radio message stating that his men would not yield an inch while fighting to the last man and last round, a mortar shell exploded directly on an ammunition stack beside him on 3 November 1947, killing him instantly. As independent India's first Param Vir Chakra recipient, his sacrifice set the standard of valour for generations to follow.",
+      "sources": [
+        {
+          "title": "Parakram Gatha – Major Somnath Sharma",
+          "url": "https://www.gallantryawards.gov.in/assets/images/books/books/1.MajorSomnathSharma-2021-03-26.pdf",
+          "publisher": "Ministry of Defence",
+          "notes": "Official account of Badgam action and sacrifice"
+        },
+        {
+          "title": "Param Vir Dirgha Feature",
+          "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
+          "publisher": "Press Information Bureau",
+          "notes": "Official narrative of Badgam leadership and sacrifice"
         }
       ]
     }

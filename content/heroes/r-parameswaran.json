@@ -38,13 +38,32 @@
     {
       "id": "ipkf-ambush",
       "heading": "IPKF Ambush Action",
-      "content": "On 25 November 1987, Major Parameswaran was returning from a search operation in Sri Lanka when his unit was ambushed at night. He manoeuvred his troops to outflank the attackers and led a counter-assault. Shot in the chest during close combat, he fought on, continued issuing orders, and inspired his men until his last breath, helping repel the ambush. He was awarded the Param Vir Chakra posthumously.",
+      "content": "Late on the night of 25 November 1987, while returning from a search operation in Sri Lanka during Operation Pawan, Major Ramaswamy Parameswaran's column was ambushed by militants. Showing instant presence of mind, he manoeuvred his men around to encircle the attackers from the rear and charged directly into the ambush.",
       "sources": [
         {
           "title": "PIB – Param Vir Dirgha Feature",
           "url": "https://www.pib.gov.in/FeaturesDeatils.aspx?ModuleId=2&NoteId=156609&id=156609&lang=1&reg=3",
           "publisher": "Press Information Bureau",
           "notes": "Official IPKF ambush narrative"
+        },
+        {
+          "title": "National War Memorial – Param Yoddhas",
+          "url": "https://nationalwarmemorial.gov.in/param-yoddhas",
+          "publisher": "National War Memorial",
+          "notes": "Memorial recognition of PVC recipients"
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-tribute",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "During fierce hand-to-hand combat in the dark, a militant shot Major Parameswaran in the chest. Undaunted, he snatched the rifle from his assailant, shot him dead, and despite his mortal wound continued issuing clear orders and rallying his troops until his last breath. Five militants were killed and the ambush was defeated. Posthumously awarded the Param Vir Chakra, Major Parameswaran's indomitable spirit stands as a timeless tribute to battlefield leadership.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official PVC awardee listing"
         },
         {
           "title": "National War Memorial – Param Yoddhas",

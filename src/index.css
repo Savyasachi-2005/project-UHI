@@ -17,6 +17,15 @@
   --text-muted: #77766f;
 
   --border-gold-alpha: rgba(198, 164, 106, 0.18);
+
+  /* shadcn-compatible tokens (mapped to archival palette) */
+  --background: var(--bg-primary);
+  --foreground: var(--warm-ivory);
+  --primary: var(--antique-gold);
+  --primary-foreground: var(--bg-primary);
+  --muted: rgba(198, 164, 106, 0.12);
+  --muted-foreground: var(--text-secondary);
+  --border: var(--border-gold-alpha);
 }
 
 html,
@@ -45,6 +54,43 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #171717 !important;
+  }
+
+  header,
+  footer {
+    display: none !important;
+  }
+
+  body.printing-memorial-card #root {
+    display: none !important;
+  }
+
+  .memorial-print-backdrop {
+    position: static !important;
+    background: #ffffff !important;
+    padding: 0 !important;
+  }
+
+  .memorial-print-sheet {
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: 2px solid #92794f !important;
+    background: #fdfbf7 !important;
+    color: #1c1917 !important;
+    box-shadow: none !important;
+  }
+
+  .memorial-print-sheet * {
+    color: #1c1917 !important;
+    border-color: #c6a46a !important;
   }
 }
 

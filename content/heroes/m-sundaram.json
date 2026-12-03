@@ -1,0 +1,72 @@
+{
+  "slug": "m-sundaram",
+  "fullName": "M. Sundaram",
+  "rank": "Superintendent (B&R Grade-I)",
+  "serviceId": "other",
+  "unit": "Border Roads Organisation (BRO)",
+  "historicalPeriod": "2008",
+  "award": {
+    "name": "Shaurya Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "",
+  "portraitImageAlt": "Portrait pending for Superintendent M. Sundaram, Border Roads Organisation, Shaurya Chakra recipient",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Superintendent (Building & Road Grade-I) M. Sundaram of the Border Roads Organisation was posthumously awarded the Shaurya Chakra for saving his road-clearing crew during a massive Himalayan landslide along the Tawaghat–Ghatiabagarh road on the Kailash Mansarovar route on 2 July 2008.",
+  "storySections": [
+    {
+      "id": "bro-service",
+      "heading": "Keeping Himalayan Lifelines Open",
+      "content": "Serving with the Border Roads Organisation (Service No. GS-172264M), M. Sundaram worked in high-risk mountain terrain to maintain strategic roads supporting border connectivity and pilgrimage routes along the Indo-Nepal frontier.",
+      "sources": [
+        {
+          "title": "Border Roads Organisation – Official Portal",
+          "url": "https://bro.gov.in/",
+          "publisher": "Border Roads Organisation",
+          "notes": "BRO strategic mountain road engineering mandate"
+        }
+      ]
+    },
+    {
+      "id": "landslide-rescue-2008",
+      "heading": "Landslide at Tawaghat–Ghatiabagarh (2 July 2008)",
+      "content": "On 2 July 2008, while clearing a major landslide along the Tawaghat–Ghatiabagarh road on the Kailash Mansarovar route, a fresh rockslide and mudslip tore down the unstable slope. Superintendent M. Sundaram immediately spotted the danger, alerted his crew, and guided every worker clear of the slide path.",
+      "sources": [
+        {
+          "title": "Border Roads Organisation – Official Portal",
+          "url": "https://bro.gov.in/",
+          "publisher": "Border Roads Organisation",
+          "notes": "BRO Himalayan road operations"
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-tribute",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "Staying behind until every member of his team reached safety, M. Sundaram was struck on the head by a falling boulder, lost his balance, and fell 60 metres down into the Kali River gorge on 2 July 2008. Posthumously awarded the Shaurya Chakra in 2009, his selfless sacrifice honours the quiet heroism of the Border Roads Organisation personnel who keep India's Himalayan lifelines open.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official Shaurya Chakra awardee registry"
+        },
+        {
+          "title": "Border Roads Organisation – Official Portal",
+          "url": "https://bro.gov.in/",
+          "publisher": "Border Roads Organisation",
+          "notes": "BRO tribute to personnel"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Shaurya Chakra",
+    "BRO",
+    "Humanitarian",
+    "2008",
+    "Himalayas",
+    "Strategic Infrastructure"
+  ]
+}

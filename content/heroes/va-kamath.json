@@ -1,0 +1,71 @@
+{
+  "slug": "va-kamath",
+  "fullName": "Vasudeva Anant Kamath",
+  "rank": "Vice Admiral",
+  "serviceId": "indian-coast-guard",
+  "unit": "Founding Director General, Indian Coast Guard",
+  "historicalPeriod": "1978-1980",
+  "award": {
+    "name": "Param Vishisht Seva Medal (PVSM) & Founding Director General",
+    "citationUrl": "https://indiancoastguard.gov.in/history"
+  },
+  "portraitImagePath": "",
+  "portraitImageAlt": "Portrait pending for Vice Admiral Vasudeva Anant Kamath, founding Director General of the Indian Coast Guard",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Vice Admiral Vasudeva Anant Kamath, PVSM, was the founding Director General of the Indian Coast Guard from 1978 to 1980. After a distinguished naval career including command of the Southern Naval Area in 1971 and the longest tenure as Vice Chief of the Naval Staff, he laid the operational and institutional foundations of India's maritime frontier guard.",
+  "storySections": [
+    {
+      "id": "naval-service",
+      "heading": "Naval Career and 1971 Command",
+      "content": "Born in March 1921 in the Madras Presidency, Vasudeva Anant Kamath joined the Royal Indian Navy as a cadet in 1938 and served through the Second World War and post-Independence naval expansion. During the 1971 Indo-Pakistani War, he commanded the Southern Naval Area, earning the Param Vishisht Seva Medal (PVSM), and went on to serve as the fourth Vice Chief of the Naval Staff from 1973 to 1977.",
+      "sources": [
+        {
+          "title": "Indian Navy – Official Portal",
+          "url": "https://indiannavy.nic.in/",
+          "publisher": "Indian Navy",
+          "notes": "Historical naval leadership context"
+        }
+      ]
+    },
+    {
+      "id": "founding-icg",
+      "heading": "Building the Indian Coast Guard",
+      "content": "When the Indian Coast Guard was formally inaugurated in August 1978 under the Coast Guard Act, 1978, Vice Admiral Kamath was appointed its first Director General, serving until March 1980. He oversaw the initial fleet transfer, regional command structuring, and early maritime law-enforcement and search-and-rescue framework that grew into a dedicated armed force protecting India's coastline and Exclusive Economic Zone.",
+      "sources": [
+        {
+          "title": "History of the Indian Coast Guard",
+          "url": "https://indiancoastguard.gov.in/history",
+          "publisher": "Indian Coast Guard",
+          "notes": "Official account of ICG establishment in 1977–1978"
+        },
+        {
+          "title": "Indian Coast Guard – About Us",
+          "url": "https://indiancoastguard.gov.in/about-us",
+          "publisher": "Indian Coast Guard",
+          "notes": "Statutory charter and founding mandate"
+        }
+      ]
+    },
+    {
+      "id": "legacy-and-tribute",
+      "heading": "Legacy & Tribute",
+      "content": "Vice Admiral Vasudeva Anant Kamath passed away on 15 January 2017 at the age of 95. Remembered as the prime architect and founding chief of the Indian Coast Guard as well as the longest-serving Vice Chief of the Naval Staff, his institutional vision continues to protect India's maritime frontiers and coastal communities.",
+      "sources": [
+        {
+          "title": "History of the Indian Coast Guard",
+          "url": "https://indiancoastguard.gov.in/history",
+          "publisher": "Indian Coast Guard",
+          "notes": "Founding Director General historical record"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Indian Coast Guard",
+    "Leadership",
+    "PVSM",
+    "1978",
+    "Maritime Security"
+  ]
+}

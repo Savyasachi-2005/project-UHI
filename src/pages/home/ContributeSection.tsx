@@ -14,8 +14,8 @@ export default function ContributeSection() {
         <div className="mt-8 grid gap-5 md:grid-cols-[1fr_auto] md:items-end">
           <div className="rounded border border-antiqueGold/20 bg-surfaceElevated/35 p-5">
             <p className="text-sm text-textSecondary">
-              Submissions are reviewed by editorial researchers before publication. Please include names, dates, units, and
-              reference links where available.
+              Share a hero, incident, or family story via the Google Form — or fork the GitHub repo to add profiles and
+              improve the archive directly. Everything is reviewed before publication.
             </p>
           </div>
           <div className="md:justify-self-end">

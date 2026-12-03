@@ -38,7 +38,7 @@
     {
       "id": "ins-khukri",
       "heading": "INS Khukri – 9 December 1971",
-      "content": "On the night of 9 December 1971, INS Khukri was hit by enemy torpedoes and began to sink. Captain Mulla supervised rescue arrangements calmly and methodically, refused to save himself by giving his own life-saving gear to a sailor, and returned to the bridge to continue rescue operations. He was last seen going down with his ship. Eighteen officers and 176 sailors were lost. Captain Mulla was awarded the Maha Vir Chakra posthumously.",
+      "content": "On the night of 9 December 1971, INS Khukri was hit by enemy torpedoes and began to sink. Captain Mulla supervised rescue arrangements calmly and methodically, refused to save himself by giving his own life-saving gear to a sailor, and returned to the bridge to continue rescue operations. Eighteen officers and 176 sailors were lost.",
       "sources": [
         {
           "title": "Gallantry Awards – Captain Mahendra Nath Mulla",
@@ -51,12 +51,25 @@
           "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898466",
           "publisher": "Press Information Bureau",
           "notes": "Official remembrance of Khukri crew and Captain Mulla"
-        },
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-tribute",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "Having ensured as many of his crew as possible could abandon ship, Captain Mahendra Nath Mulla chose to remain at his post and was last seen going down with INS Khukri into the Arabian Sea on 9 December 1971. Awarded the Maha Vir Chakra posthumously, his selfless command is honoured at the INS Khukri Memorial in Diu and remembered as one of the finest traditions of the Indian Navy.",
+      "sources": [
         {
           "title": "INS Khukri Memorial – Diu",
           "url": "https://diu.gov.in/tourist-place/ins-khukri/",
           "publisher": "Government of India – Diu District",
           "notes": "Memorial account of the sinking and sacrifice"
+        },
+        {
+          "title": "PIB – Tribute to INS Khukri",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1898466",
+          "publisher": "Press Information Bureau",
+          "notes": "Official remembrance of Khukri crew and Captain Mulla"
         }
       ]
     }

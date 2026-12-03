@@ -1,0 +1,59 @@
+{
+  "slug": "rakesh-kumar-rana",
+  "fullName": "Rakesh Kumar Rana",
+  "rank": "Commandant",
+  "serviceId": "indian-coast-guard",
+  "unit": "Indian Coast Guard Aviation (ALH Mk-III)",
+  "historicalPeriod": "2024",
+  "award": {
+    "name": "Tatrakshak Medal (Gallantry, Posthumous)",
+    "citationUrl": "https://indiancoastguard.gov.in/medals"
+  },
+  "portraitImagePath": "",
+  "portraitImageAlt": "Portrait pending for Commandant Rakesh Kumar Rana, Tatrakshak Medal (Gallantry) recipient",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Commandant Rakesh Kumar Rana was an Indian Coast Guard pilot-in-command who made the supreme sacrifice during a night-time medical evacuation mission off Porbandar, Gujarat, on 2 September 2024. He was posthumously awarded the Tatrakshak Medal (Gallantry) for courage and devotion to duty in maritime search and rescue.",
+  "storySections": [
+    {
+      "id": "medevac-mission",
+      "heading": "Night Rescue Mission Off Porbandar",
+      "content": "On the night of 2 September 2024, Commandant Rakesh Kumar Rana piloted an Indian Coast Guard Advanced Light Helicopter (ALH Mk-III) with four crew members on a medical evacuation sortie to rescue a critically injured crew member aboard the motor tanker Hari Leela roughly 30 nautical miles southwest of Porbandar, Gujarat.",
+      "sources": [
+        {
+          "title": "Indian Coast Guard – Overview",
+          "url": "https://indiancoastguard.gov.in/overview",
+          "publisher": "Indian Coast Guard",
+          "notes": "ICG aviation and search-and-rescue operational mandate"
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-honour",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "While approaching the vessel in challenging night maritime conditions on 2 September 2024, the helicopter was forced to make an emergency ditching into the Arabian Sea. One aircrew diver was rescued immediately, while Commandant Rana and two crewmates—Commandant (JG) Vipin Babu and Pradhan Navik (RP) Karan Singh—lost their lives in the line of duty. After an intensive month-long joint search by the Indian Coast Guard and Indian Navy, his mortal remains were recovered on 10 October 2024. Posthumously awarded the Tatrakshak Medal (Gallantry), his sacrifice embodies the Coast Guard motto 'Vayam Rakshamah'—We Protect.",
+      "sources": [
+        {
+          "title": "Indian Coast Guard – Medals and Gallantry Awards",
+          "url": "https://indiancoastguard.gov.in/medals",
+          "publisher": "Indian Coast Guard",
+          "notes": "Tatrakshak Medal (Gallantry) framework"
+        },
+        {
+          "title": "Mission and Motto – Indian Coast Guard",
+          "url": "https://www.indiancoastguard.gov.in/mission-and-motto",
+          "publisher": "Indian Coast Guard",
+          "notes": "Humanitarian search-and-rescue duty under Vayam Rakshamah"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Tatrakshak Medal",
+    "Indian Coast Guard",
+    "Search and Rescue",
+    "Humanitarian",
+    "2024",
+    "Porbandar"
+  ]
+}

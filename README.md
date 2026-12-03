@@ -2,9 +2,11 @@
 
 **They stood between us and the unknown.**
 
-*Unsung Heroes of India* is a digital memorial and living archive dedicated to the men and women who protected this nation - often far from recognition, and sometimes at the cost of their lives.
+*Unsung Heroes of India* is a digital memorial and living archive dedicated to the men and women who protected this nation — often far from recognition, and sometimes at the cost of their lives.
 
 This project remembers soldiers, sailors, air warriors, coast guards, CAPF personnel, and other defence contributors whose courage, service, and sacrifice deserve to be known with dignity.
+
+> Independent memorial archive. No official government affiliation or endorsement is implied.
 
 ---
 
@@ -20,12 +22,25 @@ Many of their stories live only in citations, family photographs, village memori
 
 ## What you will find here
 
-- Stories of gallantry, leadership, and lifelong service  
-- Profiles drawn from documented historical and official sources  
+- Hero profiles drawn from documented historical and official sources  
 - An introduction to India’s defence and national security services  
-- A growing collection of heroes whose names deserve wider remembrance  
+- A defence timeline of eras and operations  
+- A growing collection of names that deserve wider remembrance  
+- A contribution path for families, researchers, and volunteers  
 
-This is not a complete record. It is a beginning - and it will keep growing.
+This is not a complete record. It is a beginning — and it will keep growing.
+
+### Site map
+
+| Path | Purpose |
+|------|---------|
+| `/` | Memorial home |
+| `/explore` | Browse all heroes |
+| `/forces` | Defence forces overview |
+| `/timeline` | Defence timeline |
+| `/hero/:slug` | Individual hero profile |
+| `/about` | About the archive |
+| `/submit` | Contribute a story or contribute via GitHub |
 
 ---
 
@@ -33,15 +48,29 @@ This is not a complete record. It is a beginning - and it will keep growing.
 
 There are still many unsung heroes waiting to be remembered.
 
-If you know a story that deserves a place here - a family member, a neighbour, a unit history, a documented act of courage - you can help preserve it.
+### 1. Share a story (no coding)
 
-### How you can contribute
+Use the contribution form:
 
-- **Share a story** through the project’s submission form  
-- **Suggest a name** that should be added to the archive  
-- **Help verify details** such as unit, date, place, award, or sources  
-- **Improve a profile** with clearer narrative, better sourcing, or respectful portrait references  
-- **Support the mission** by spreading the word so more families and researchers can contribute  
+**[Unsung Heroes of India — Contribute a Story](https://forms.gle/P2WmSLBfDhNvtGrz8)**
+
+You can submit:
+
+- A **hero profile**
+- An **incident or operation**
+- A **personal / family story**
+- A **correction** to an existing entry
+
+Every submission is reviewed and verified before publication.
+
+### 2. Contribute on GitHub
+
+Repository: **[Savyasachi-2005/project-UHI](https://github.com/Savyasachi-2005/project-UHI)**
+
+1. Fork the repository  
+2. Add or improve content under `content/`  
+3. Open a pull request with sources listed  
+4. Or [open an issue](https://github.com/Savyasachi-2005/project-UHI/issues) to suggest a name without writing code  
 
 ### What helps most
 
@@ -55,7 +84,34 @@ When sharing a story, include as much of the following as you can:
 - Reliable sources, links, or references  
 - Permission notes for any photographs you share  
 
-Every submission is reviewed with care before publication. Accuracy and respect matter more than speed.
+Accuracy and respect matter more than speed.
+
+### Adding a hero via JSON (advanced)
+
+Hero profiles live in `content/heroes/*.json`.
+
+1. Copy an existing file in `content/heroes/` as a starting point  
+2. Use a unique `slug` (lowercase, hyphenated) matching the filename  
+3. Fill `fullName`, `rank`, `serviceId`, `unit`, dates/period, award, intro, and `storySections` with sources  
+4. Set `serviceId` to one of: `indian-army`, `indian-navy`, `indian-air-force`, `indian-coast-guard`, `capf`, `other-contributors`  
+5. Open a pull request  
+
+Service pages live in `content/services/*/service.json` (see `content/services/service.template.json`).
+
+---
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open the URL shown in the terminal (usually `http://localhost:5173`).
+
+```bash
+npm run build
+```
 
 ---
 
@@ -64,7 +120,7 @@ Every submission is reviewed with care before publication. Accuracy and respect 
 - Stories are treated with dignity  
 - Claims are grounded in documented sources wherever possible  
 - This archive remains independent and memorial in spirit  
-- No official government affiliation or endorsement is implied  
+- Planned sections (region discovery, sources hub, awards index, and more) are marked as coming soon on the site  
 
 ---
 
@@ -74,10 +130,10 @@ Some of India’s most meaningful stories may never appear in textbooks.
 
 They may live in a mother’s memory, a unit diary, a fading newspaper cutting, or a photograph kept carefully for decades.
 
-If you carry one of those stories, this archive is for you - and for them.
+If you carry one of those stories, this archive is for you — and for them.
 
 **Know a story that deserves to be remembered?**  
-Help us add it.
+Help us add it: [Contribute form](https://forms.gle/P2WmSLBfDhNvtGrz8) · [GitHub](https://github.com/Savyasachi-2005/project-UHI) · `/submit`
 
 ---
 

@@ -51,7 +51,15 @@ function inferAwardCategory(awardName?: string): 'wartime' | 'peacetime' | 'serv
   if (lower.includes('param vir') || lower.includes('maha vir') || lower.includes('vir chakra')) {
     return 'wartime'
   }
-  if (lower.includes('chief') || lower.includes('staff') || lower.includes('seva')) {
+  if (
+    lower.includes('ashoka chakra') ||
+    lower.includes('kirti chakra') ||
+    lower.includes('shaurya chakra') ||
+    lower.includes('tatrakshak')
+  ) {
+    return 'peacetime'
+  }
+  if (lower.includes('chief') || lower.includes('director general') || lower.includes('staff') || lower.includes('seva')) {
     return 'service'
   }
   return 'wartime'
@@ -63,7 +71,7 @@ function inferOperations(period: string, tags: string[]): string[] {
   if (/(1947|1948)/.test(haystack)) ids.push('op-1947-48')
   if (/1962|zoji|rezang/.test(haystack)) ids.push('op-1962')
   if (/1965|asal|khem|sialkot/.test(haystack)) ids.push('op-1965')
-  if (/1971|khukri|gangasagar|srinagar/.test(haystack) && !/1947/.test(period)) ids.push('op-1971')
+  if (/1971|khukri|gangasagar|srinagar|raja mohtam/.test(haystack) && !/1947/.test(period)) ids.push('op-1971')
   if (/1999|kargil|vijay|khalubar|flat top/.test(haystack)) ids.push('op-vijay')
   if (/1987|ipkf|sri lanka/.test(haystack)) ids.push('op-ipkf')
   if (/goa|1958|1961|1962/.test(haystack) && /katari|cns|naval staff|vikrant/.test(haystack)) {
@@ -74,7 +82,15 @@ function inferOperations(period: string, tags: string[]): string[] {
 
 function inferStoryCategory(hero: ContentHero): StoryCategory {
   const award = hero.award?.name?.toLowerCase() ?? ''
-  if (award.includes('chief') || hero.tags?.some((tag) => tag.toLowerCase().includes('leadership'))) {
+  const tags = hero.tags?.map((tag) => tag.toLowerCase()) ?? []
+  if (tags.some((tag) => tag.includes('humanitarian') || tag.includes('rescue'))) {
+    return 'humanitarian'
+  }
+  if (
+    award.includes('chief') ||
+    award.includes('director general') ||
+    tags.some((tag) => tag.includes('leadership'))
+  ) {
     return 'leadership'
   }
   return 'gallantry'

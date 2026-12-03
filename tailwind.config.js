@@ -1,3 +1,5 @@
+import animate from 'tailwindcss-animate'
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: ['./index.html', './src/**/*.{ts,tsx}'],
@@ -13,6 +15,17 @@ export default {
         textSecondary: 'var(--text-secondary)',
         textMuted: 'var(--text-muted)',
         borderGoldAlpha: 'var(--border-gold-alpha)',
+        border: 'var(--border)',
+        background: 'var(--background)',
+        foreground: 'var(--foreground)',
+        primary: {
+          DEFAULT: 'var(--primary)',
+          foreground: 'var(--primary-foreground)',
+        },
+        muted: {
+          DEFAULT: 'var(--muted)',
+          foreground: 'var(--muted-foreground)',
+        },
       },
       fontFamily: {
         serif: ['Cormorant Garamond', 'ui-serif', 'Georgia', 'serif'],
@@ -24,6 +37,5 @@ export default {
       },
     },
   },
-  plugins: [],
+  plugins: [animate],
 }
-

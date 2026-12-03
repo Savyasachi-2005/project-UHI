@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { X } from 'lucide-react'
+import { ArrowUpRight, FileBadge2, X } from 'lucide-react'
 import Container from '../../components/layout/Container'
 import SectionHeading from '../../components/layout/SectionHeading'
+import MemorialCardModal from '../../components/memorial/MemorialCardModal'
+import ShareStoryButton from '../../components/share/ShareStoryButton'
 import { usePageMeta } from '../../lib/seo/usePageMeta'
 import { useAsyncData } from '../../hooks/useAsyncData'
 import { archiveRepository } from '../../data/repository'
@@ -19,19 +21,20 @@ export default function ArchiveSearchPage() {
   const heroes = heroState.data ?? []
   const services = serviceState.data ?? []
   const [activeSlug, setActiveSlug] = useState<string | null>(null)
+  const [memorialHero, setMemorialHero] = useState<Hero | null>(null)
 
   const activeHero = heroes.find((hero) => hero.slug === activeSlug) ?? null
   const serviceName = (hero: Hero) =>
     services.find((service) => service.id === hero.serviceId)?.name ?? hero.serviceId
 
   useEffect(() => {
-    if (!activeSlug) return
+    if (!activeSlug || memorialHero) return
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setActiveSlug(null)
     }
     window.addEventListener('keydown', onKeyDown)
     return () => window.removeEventListener('keydown', onKeyDown)
-  }, [activeSlug])
+  }, [activeSlug, memorialHero])
 
   return (
     <section className="py-16">
@@ -40,7 +43,7 @@ export default function ArchiveSearchPage() {
           <SectionHeading
             eyebrow="EXPLORE ARCHIVE"
             title="Heroes of India"
-            subtitle="Click a portrait to open the full story."
+            subtitle="Click a portrait to open the full story, or generate a printable & shareable memorial card."
           />
           <p className="mt-6 max-w-3xl border-l-2 border-antiqueGold bg-antiqueGold/10 px-4 py-3 text-sm leading-relaxed text-warmIvory">
             <span className="font-medium text-antiqueGold">Many unsung heroes are still waiting to be remembered.</span>{' '}
@@ -141,6 +144,29 @@ export default function ArchiveSearchPage() {
               )}
             </div>
 
+            <div className="mt-4 flex flex-wrap gap-2.5">
+              <button
+                type="button"
+                onClick={() => setMemorialHero(activeHero)}
+                className="inline-flex items-center gap-2 rounded border border-antiqueGold/70 bg-antiqueGold/10 px-3 py-2 font-mono text-xs tracking-[0.14em] text-warmIvory transition hover:bg-antiqueGold/20"
+              >
+                <FileBadge2 size={14} className="text-antiqueGold" />
+                MEMORIAL CARD (PRINT / PNG)
+              </button>
+
+              <ShareStoryButton
+                title={`${activeHero.rank} ${activeHero.fullName}`}
+                url={`${window.location.origin}/hero/${activeHero.slug}`}
+              />
+
+              <Link
+                to={`/hero/${activeHero.slug}`}
+                className="inline-flex items-center gap-1.5 rounded border border-antiqueGold/30 px-3 py-2 font-mono text-xs tracking-[0.14em] text-antiqueGold transition hover:bg-surfaceElevated"
+              >
+                FULL PROFILE <ArrowUpRight size={13} />
+              </Link>
+            </div>
+
             {activeHero.award ? (
               <div className="mt-4 rounded border border-antiqueGold/20 bg-surfaceElevated/30 px-3 py-2 text-xs text-antiqueGold">
                 {activeHero.award.name}
@@ -163,28 +189,37 @@ export default function ArchiveSearchPage() {
             <p className="mt-4 text-sm leading-relaxed text-textSecondary">{activeHero.intro}</p>
 
             <div className="mt-5 space-y-5">
-              {activeHero.storySections.map((section) => (
-                <div key={section.id}>
-                  <h4 className="font-serif text-xl text-warmIvory">{section.heading}</h4>
-                  <p className="mt-2 text-sm leading-relaxed text-textSecondary">{section.content}</p>
-                  {section.sources.length ? (
-                    <ul className="mt-3 space-y-1">
-                      {section.sources.map((source) => (
-                        <li key={source.url} className="text-xs text-textMuted">
-                          <a
-                            href={source.url}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="text-antiqueGold underline decoration-antiqueGold/40 underline-offset-4"
-                          >
-                            {source.title}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-                </div>
-              ))}
+              {activeHero.storySections.map((section) => {
+                const isTribute = section.id === 'sacrifice-and-tribute' || section.id === 'legacy-and-tribute'
+                return (
+                  <div
+                    key={section.id}
+                    className={isTribute ? 'rounded border border-antiqueGold/40 bg-antiqueGold/5 p-4' : ''}
+                  >
+                    {isTribute ? (
+                      <div className="mb-1 font-mono text-[10px] tracking-[0.18em] text-antiqueGold">IN MEMORIAM</div>
+                    ) : null}
+                    <h4 className="font-serif text-xl text-warmIvory">{section.heading}</h4>
+                    <p className="mt-2 text-sm leading-relaxed text-textSecondary">{section.content}</p>
+                    {section.sources.length ? (
+                      <ul className="mt-3 space-y-1">
+                        {section.sources.map((source) => (
+                          <li key={source.url} className="text-xs text-textMuted">
+                            <a
+                              href={source.url}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="text-antiqueGold underline decoration-antiqueGold/40 underline-offset-4"
+                            >
+                              {source.title}
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
+                  </div>
+                )
+              })}
             </div>
 
             {activeHero.tags.length ? (
@@ -201,6 +236,14 @@ export default function ArchiveSearchPage() {
             ) : null}
           </div>
         </div>
+      ) : null}
+
+      {memorialHero ? (
+        <MemorialCardModal
+          hero={memorialHero}
+          serviceName={serviceName(memorialHero)}
+          onClose={() => setMemorialHero(null)}
+        />
       ) : null}
     </section>
   )

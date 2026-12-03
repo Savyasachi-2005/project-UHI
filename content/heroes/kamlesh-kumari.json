@@ -1,0 +1,85 @@
+{
+  "slug": "kamlesh-kumari",
+  "fullName": "Kamlesh Kumari",
+  "rank": "Constable",
+  "serviceId": "capf",
+  "unit": "88th Mahila Battalion, Central Reserve Police Force (CRPF)",
+  "state": "Uttar Pradesh",
+  "historicalPeriod": "2001",
+  "award": {
+    "name": "Ashoka Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "",
+  "portraitImageAlt": "Portrait pending for Constable Kamlesh Kumari, Ashoka Chakra recipient",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Constable Kamlesh Kumari of the Central Reserve Police Force was the first female police and paramilitary personnel awarded the Ashoka Chakra. On 13 December 2001, she spotted and challenged armed terrorists breaching the Parliament House complex in New Delhi, raising the alarm that enabled security forces to seal the building before sacrificing her life.",
+  "storySections": [
+    {
+      "id": "service-background",
+      "heading": "Service with the 88th Mahila Battalion",
+      "content": "Kamlesh Kumari hailed from Sikanderpur in Kannauj district, Uttar Pradesh, and served as a Constable in the 88th Mahila Battalion of the Central Reserve Police Force (CRPF). In December 2001 she was deployed on security duty at Iron Gate No. 1 of the Parliament House complex in New Delhi.",
+      "sources": [
+        {
+          "title": "Central Reserve Police Force – Official Portal",
+          "url": "https://crpf.gov.in/",
+          "publisher": "Central Reserve Police Force",
+          "notes": "CRPF institutional and personnel records"
+        },
+        {
+          "title": "Ministry of Home Affairs – Police-II Division",
+          "url": "https://www.mha.gov.in/police-ii-division",
+          "publisher": "Ministry of Home Affairs",
+          "notes": "CAPF administrative and service overview"
+        }
+      ]
+    },
+    {
+      "id": "parliament-defence-2001",
+      "heading": "Defence of Parliament House (13 December 2001)",
+      "content": "On 13 December 2001, a vehicle carrying heavily armed terrorists breached the Parliament perimeter using a forged pass. Stationed at Iron Gate No. 1, Constable Kamlesh Kumari was the first security personnel to identify the threat. Refusing to retreat, she rushed forward to challenge the vehicle and shouted warnings to alert nearby security teams, enabling the main doors to be sealed in time. She was struck by multiple bullets in the line of fire and died on the spot.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official national gallantry award registry"
+        },
+        {
+          "title": "Bharat Ke Veer – About Us",
+          "url": "https://bharatkeveer.gov.in/about",
+          "publisher": "Ministry of Home Affairs",
+          "notes": "Recognition of CAPF personnel who made the supreme sacrifice"
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-tribute",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "By blowing the attackers' cover at the very threshold of Parliament House, Constable Kamlesh Kumari saved the lives of leaders, staff, and fellow security personnel inside. On 26 January 2002, she was posthumously conferred the Ashoka Chakra—becoming the first female police and paramilitary personnel to receive India's highest peacetime gallantry honour.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official Ashoka Chakra listing"
+        },
+        {
+          "title": "Central Reserve Police Force – Official Portal",
+          "url": "https://crpf.gov.in/",
+          "publisher": "Central Reserve Police Force",
+          "notes": "CRPF memorial tribute"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Ashoka Chakra",
+    "CRPF",
+    "CAPF",
+    "2001",
+    "Parliament Defence",
+    "Women in Uniform"
+  ]
+}

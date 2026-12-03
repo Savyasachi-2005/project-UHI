@@ -53,6 +53,19 @@
           "notes": "Supports official Navy institutional identity of the period"
         }
       ]
+    },
+    {
+      "id": "legacy-and-tribute",
+      "heading": "Legacy & Tribute",
+      "content": "Admiral Ram Dass Katari passed away on 21 January 1983 in Secunderabad at the age of 71. As the first Indian Chief of the Naval Staff and author of the memoir 'A Sailor Remembers', he helped steer the Indian Navy into the modern era and is honoured annually through the Admiral R. D. Katari Memorial Lecture and heritage memorials.",
+      "sources": [
+        {
+          "title": "24th Admiral RD Katari Memorial Lecture",
+          "url": "https://indiannavy.nic.in/content/24th-admiral-rd-katari-memorial-lecture",
+          "publisher": "Indian Navy",
+          "notes": "Official Navy memorial tribute"
+        }
+      ]
     }
   ],
   "tags": [

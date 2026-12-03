@@ -78,6 +78,10 @@ export type TimelineEvent = {
   yearEnd?: number
   title: string
   summary: string
+  context?: string
+  theatre?: string
+  serviceIds?: ServiceId[]
+  highlights?: string[]
   relatedHeroSlugs: string[]
   sources: HistoricalSource[]
 }

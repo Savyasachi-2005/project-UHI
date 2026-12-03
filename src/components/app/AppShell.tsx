@@ -13,7 +13,7 @@ export default function AppShell({ children }: Props) {
       <div className="min-h-screen bg-bgPrimary text-warmIvory">
         <SiteHeader />
 
-        <main>{children}</main>
+        <main className="pb-24 sm:pb-0 sm:pt-20">{children}</main>
         <SiteFooter />
       </div>
     </ErrorBoundary>

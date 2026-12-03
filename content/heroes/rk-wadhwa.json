@@ -1,0 +1,79 @@
+{
+  "slug": "rk-wadhwa",
+  "fullName": "Ram Krishan Wadhwa",
+  "rank": "Assistant Commandant",
+  "serviceId": "capf",
+  "unit": "31st Battalion, Border Security Force (BSF)",
+  "state": "Punjab",
+  "historicalPeriod": "1971",
+  "award": {
+    "name": "Maha Vir Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "",
+  "portraitImageAlt": "Portrait pending for Assistant Commandant Ram Krishan Wadhwa, Maha Vir Chakra recipient",
+  "portraitImageCredit": "",
+  "portraitImageLicense": "",
+  "intro": "Assistant Commandant Ram Krishan Wadhwa is the only Border Security Force officer to have been awarded the Maha Vir Chakra. During the 1971 Indo-Pakistani War, he led an outnumbered BSF team to recapture the Raja Mohtam border outpost in Punjab and held it under heavy artillery fire until he fell in action on 11 December 1971.",
+  "storySections": [
+    {
+      "id": "early-service",
+      "heading": "From the Artillery to the Border Security Force",
+      "content": "Born on 10 November 1940 in Jalandhar, Punjab, Ram Krishan Wadhwa served in the Indian Army's Regiment of Artillery from 1963 to 1967 before joining the Border Security Force in July 1968. During the 1971 war, he served as a Company Commander with the 31st Battalion BSF in the Mamdot sector of Ferozepur, Punjab.",
+      "sources": [
+        {
+          "title": "Border Security Force – Official Portal",
+          "url": "https://bsf.gov.in/",
+          "publisher": "Border Security Force",
+          "notes": "BSF institutional history and border-guarding role"
+        }
+      ]
+    },
+    {
+      "id": "battle-of-raja-mohtam",
+      "heading": "Battle of Raja Mohtam (December 1971)",
+      "content": "After the strategic Raja Mohtam border outpost fell to enemy forces on 3 December 1971, Assistant Commandant Wadhwa was tasked with retaking it. On the night of 6–7 December 1971, he led a small assault party through a heavily mined approach under intense fire and recaptured the post after a fierce three-hour fight.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official Maha Vir Chakra registry"
+        },
+        {
+          "title": "Ministry of Home Affairs – Police-II Division",
+          "url": "https://www.mha.gov.in/police-ii-division",
+          "publisher": "Ministry of Home Affairs",
+          "notes": "CAPF service framework"
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-tribute",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "On 11 December 1971, as enemy forces mounted a massive counter-attack with heavy artillery bombardment, Assistant Commandant Ram Krishan Wadhwa moved from trench to trench rallying his outnumbered garrison until he was fatally struck by enemy shelling. Posthumously awarded the Maha Vir Chakra—the only BSF officer to receive this decoration—his sacrifice is commemorated every year on 11 December as Raja Mohtam Day.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official Maha Vir Chakra registry"
+        },
+        {
+          "title": "Border Security Force – Official Portal",
+          "url": "https://bsf.gov.in/",
+          "publisher": "Border Security Force",
+          "notes": "BSF commemoration of Raja Mohtam"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Maha Vir Chakra",
+    "BSF",
+    "CAPF",
+    "1971",
+    "Raja Mohtam",
+    "Ferozepur"
+  ]
+}

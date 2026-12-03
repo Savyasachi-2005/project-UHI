@@ -1,0 +1,73 @@
+{
+  "slug": "sandeep-unnikrishnan",
+  "fullName": "Sandeep Unnikrishnan",
+  "rank": "Major",
+  "serviceId": "other",
+  "unit": "51 Special Action Group, National Security Guard (NSG)",
+  "state": "Kerala",
+  "historicalPeriod": "2008",
+  "award": {
+    "name": "Ashoka Chakra (Posthumous)",
+    "citationUrl": "https://gallantryawards.gov.in/awards"
+  },
+  "portraitImagePath": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Bust_of_Major_Sandeep_Unnikrishnan_at_Bangalore.jpg",
+  "portraitImageAlt": "Memorial bust of Major Sandeep Unnikrishnan, Ashoka Chakra recipient, in Bengaluru",
+  "portraitImageCredit": "Wikimedia Commons",
+  "portraitImageLicense": "Wikimedia Commons file",
+  "intro": "Major Sandeep Unnikrishnan served with the 51 Special Action Group of the National Security Guard. During Operation Black Tornado in Mumbai on 27–28 November 2008, he led commandos at the Taj Mahal Palace Hotel, rescued 14 hostages, and saved an injured teammate before laying down his life.",
+  "storySections": [
+    {
+      "id": "early-life-and-service",
+      "heading": "From Bengaluru to the Black Cats",
+      "content": "Born on 15 March 1977 in Kozhikode, Kerala, and raised in Bengaluru, Karnataka, Sandeep Unnikrishnan graduated from the National Defence Academy and was commissioned into the 7th Battalion of the Bihar Regiment before volunteering for the elite 51 Special Action Group (SAG) of the National Security Guard (NSG).",
+      "sources": [
+        {
+          "title": "National Security Guard – Official Portal",
+          "url": "https://nsg.gov.in/",
+          "publisher": "National Security Guard",
+          "notes": "NSG 51 SAG counter-terrorism role"
+        }
+      ]
+    },
+    {
+      "id": "operation-black-tornado",
+      "heading": "Operation Black Tornado (November 2008)",
+      "content": "On 27 November 2008, Major Unnikrishnan led a commando team into the Taj Mahal Palace Hotel in Mumbai during the 26/11 terrorist attacks, rescuing 14 hostages. When his team came under intense hostile fire and a fellow commando was grievously wounded, Major Unnikrishnan pinned down the attackers with accurate fire and ensured his injured teammate was evacuated to safety.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official Ashoka Chakra registry"
+        }
+      ]
+    },
+    {
+      "id": "sacrifice-and-tribute",
+      "heading": "Supreme Sacrifice & Tribute",
+      "content": "Shot in the right arm while shielding his wounded teammate, Major Sandeep Unnikrishnan refused to fall back and pressed forward alone against the terrorists until his last breath on 28 November 2008. Posthumously awarded the Ashoka Chakra on 26 January 2009, his final selfless stand at the Taj Mahal Palace Hotel remains an unforgettable tribute to courage.",
+      "sources": [
+        {
+          "title": "Gallantry Awards Portal",
+          "url": "https://gallantryawards.gov.in/awards",
+          "publisher": "Ministry of Defence",
+          "notes": "Official Ashoka Chakra registry"
+        },
+        {
+          "title": "National Security Guard – Official Portal",
+          "url": "https://nsg.gov.in/",
+          "publisher": "National Security Guard",
+          "notes": "NSG tribute to 51 SAG"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "Ashoka Chakra",
+    "NSG",
+    "Operation Black Tornado",
+    "2008",
+    "Mumbai",
+    "Bengaluru"
+  ]
+}
